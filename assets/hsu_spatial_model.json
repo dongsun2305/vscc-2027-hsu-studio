@@ -132,9 +132,11 @@
       },
       "aurora_204": {
         "total_indoor_m2": 238.82,
-        "fixed_obstruction_m2": 89.13,
+        "fixed_obstruction_m2": 75.16,
         "circulation_proposed_m2": 36.24,
-        "research_seating_area_m2": 113.45
+        "research_seating_area_m2": 127.42,
+        "wing_storage_m2": 6.66,
+        "wing_technic_m2": 6.63
       }
     },
     "photo_calibration_evidence": [
@@ -527,12 +529,12 @@
         "error_note": "±0.4 m; trừ lỗ thang 12.0 m²"
       },
       {
-        "metric": "Hội trường Aurora 204 (lòng phòng, sân khấu, 3 cửa, 108 ghế bậc)",
-        "v6": "21.60 × 11.40 m, sân khấu sâu 3.40m cao 0.58m, 3 cửa mở thông tường chung Y=18.72m",
-        "v7": "Giữ nguyên hình học đã kiểm chứng #046/#078/#112/#162/#395/#396, khớp đồng trục ngay phía trên sảnh G",
-        "status": "ESTIMATED",
-        "source": "#046, #048, #063, #078, #112, #162, v30",
-        "error_note": "±0.4 m"
+        "metric": "Hội trường Aurora 204 (lòng phòng, sân khấu + 2 cánh kỹ thuật/chứa đồ, 3 cửa, 108 ghế bậc)",
+        "v6": "21.60 × 11.40 m, sân khấu kịch tường 10.90m (chưa tách 2 cánh)",
+        "v7": "Sân khấu giữa 7.05×3.40m (+0.58m), mở 2 cánh sàn phẳng: Cánh trái chứa đồ (~6.66m²) & Cánh phải chạy Kỹ thuật/Technic (~6.63m²)",
+        "status": "VERIFIED_TOPOLOGY / ESTIMATED_DIM",
+        "source": "Xác nhận CĐT + #046, #048, #063, #075, #076, #162, #164, #165",
+        "error_note": "±0.35 m; cần đo chiều rộng thực hai cánh sau rèm đen"
       }
     ]
   },
@@ -2333,7 +2335,7 @@
         "w": 21.6,
         "d": 11.4
       },
-      "scale_note": "Global X=-4.2..17.4m (21.6m E-W), Y=18.72..30.12m (11.4m N-S), Z=+7.70m | Sân khấu Đông (+0.58m), 108 Khán đài Tây",
+      "scale_note": "Lòng hội trường ~21.6×11.4m [E], liên thông trực tiếp Sảnh T2 qua 3 cửa. Sân khấu nâng giữa rộng ~7.05m (+0.58m), mở 2 cánh sàn phẳng sau rèm đen: Cánh trái (Bắc) chứa đồ/đạo cụ (~6.66 m² [E]) & Cánh phải (Nam) chạy Kỹ thuật / Technic (~6.63 m² [E]).",
       "north_arrow_label": "Bắc (-Y · Tường chung 3 cửa ra Sảnh T2)",
       "south_label": "Nam (+Y · Tường gỗ tiêu âm liền 0 cửa)",
       "floor_polygons": [
@@ -2360,17 +2362,65 @@
           ],
           "fill": "#f1f5f9",
           "status": "estimated"
+        },
+        {
+          "id": "fl_a_wing_storage",
+          "label": "Cánh gà Trái (Bắc) – Khu chứa đồ & Đạo cụ (~6.66 m² [E])",
+          "points": [
+            [
+              13.8,
+              18.84
+            ],
+            [
+              17.2,
+              18.84
+            ],
+            [
+              17.2,
+              20.9
+            ],
+            [
+              13.8,
+              20.9
+            ]
+          ],
+          "fill": "#fef9c3",
+          "status": "estimated"
+        },
+        {
+          "id": "fl_a_wing_technic",
+          "label": "Cánh gà Phải (Nam) – Khu chạy Kỹ thuật / Technic (~6.63 m² [E])",
+          "points": [
+            [
+              13.8,
+              27.95
+            ],
+            [
+              17.2,
+              27.95
+            ],
+            [
+              17.2,
+              30.0
+            ],
+            [
+              13.8,
+              30.0
+            ]
+          ],
+          "fill": "#e0f2fe",
+          "status": "verified"
         }
       ],
       "architecture": [
         {
           "id": "a_stage",
           "type": "stage",
-          "label": "Sân khấu nâng +0.58m & LED 16:9 (Đông) [V]",
+          "label": "Sân khấu nâng +0.58m & LED 16:9 (7.05×3.40m) [V]",
           "x": 13.8,
-          "y": 18.97,
+          "y": 20.9,
           "w": 3.4,
-          "d": 10.9,
+          "d": 7.05,
           "h": 0.58,
           "status": "verified",
           "evidence": "#046, #063, #162"
@@ -2745,21 +2795,37 @@
             {
               "id": "a_tech",
               "type": "tech_desk",
-              "label": "Bàn Kỹ thuật AV / LED",
-              "x": 3.8,
-              "y": 19.05,
+              "label": "Bàn Kỹ thuật AV / LED (Khu Technic)",
+              "x": 14.65,
+              "y": 28.88,
               "z": 0.0,
               "w": 1.8,
               "d": 0.72,
               "h": 0.8,
-              "rot": 0,
+              "rot": 180,
               "color": "#0f766e",
               "layer": "equipment",
               "verification": "PROPOSED_2027",
               "tablesCount": 1,
               "chairsCount": 2,
               "powerNeeded": true,
-              "meta": "Điều khiển âm thanh, ánh sáng, slide LED"
+              "meta": "Khu chạy Kỹ thuật (Technic) cánh phải sân khấu — điều khiển âm thanh, ánh sáng, LED (#048/#162/#164)"
+            },
+            {
+              "id": "a_storage_rack",
+              "type": "display_shelf",
+              "label": "Kệ chứa đồ & Đạo cụ BTC (Cánh trái)",
+              "x": 16.05,
+              "y": 19.45,
+              "z": 0.0,
+              "w": 1.2,
+              "d": 0.45,
+              "h": 1.8,
+              "rot": 90,
+              "color": "#b45309",
+              "layer": "equipment",
+              "verification": "PROPOSED_2027",
+              "meta": "Khu chứa đồ, quà tặng & đạo cụ phía sau rèm cánh trái (gần Cửa #1 0204)"
             }
           ]
         },
@@ -2770,15 +2836,17 @@
         },
         "option_empty_base": {
           "name": "Hội trường trống – Kiến trúc nền HSU (0 vật thể sự kiện)",
-          "description": "Chỉ giữ kiến trúc nền cố định (sân khấu, màn LED, 108 ghế khán đài bậc thang), để BTC tự bố trí từ đầu.",
+          "description": "Chỉ giữ kiến trúc nền cố định (sân khấu giữa, màn LED, 2 cánh kỹ thuật/chứa đồ trống, 108 ghế khán đài bậc thang), để BTC tự bố trí từ đầu.",
           "items": []
         }
       },
       "area_accounting": {
         "total_indoor_m2": 238.82,
-        "fixed_obstruction_m2": 89.13,
+        "fixed_obstruction_m2": 75.16,
         "circulation_proposed_m2": 36.24,
-        "research_seating_area_m2": 113.45
+        "research_seating_area_m2": 127.42,
+        "wing_storage_m2": 6.66,
+        "wing_technic_m2": 6.63
       }
     }
   }
