@@ -1,0 +1,441 @@
+{
+  "schema": "hsu-unified-building-v1",
+  "building": {
+    "name": "Hoa Sen University – Main Campus (08 Nguyen Van Trang)",
+    "address": "08 Nguyen Van Trang, Ben Thanh Ward, District 1, Ho Chi Minh City, Vietnam",
+    "architects": "Julien Smith & Mathieu Villemonteil (Archetype Vietnam) / Coteba (Artelia)",
+    "project_management": "FQM",
+    "main_contractor": "Unicons (structural/architectural 2012-2013); KNCVN (interior 2014)",
+    "scale_verified": "2 basements (B1-B2) + 10 stories above ground (G + F1..F9)",
+    "site_area_m2": {
+      "value": 1483,
+      "status": "VERIFIED",
+      "source": "fqm.com.vn / unicons.vn"
+    },
+    "gfa_m2": {
+      "value_range": "11,754 - 11,941",
+      "status": "VERIFIED",
+      "source": "fqm.com.vn / tuoitre.vn / hoasen.edu.vn"
+    },
+    "facade_verified": "Curtain wall alternating gray architectural glass and horizontal terracotta louver tiles (Renzo Piano inspired)"
+  },
+  "coordinate_system": {
+    "origin_description": "NW corner of Vertical Elevator Shaft Core (Elevators 1-2-3) at Ground Floor Finished Floor (Z = 0.00m)",
+    "axes": {
+      "+X": "East (out of elevator doors into Main Lobby Spine -> Column G / Column 2 -> Aurora Hall Stage)",
+      "-X": "West (toward 08 Nguyen Van Trang street frontage at X ~ -4.2m)",
+      "+Y": "South (from North Reception P.001 Y=0.0m -> Elev 1 -> Elev 2 -> Elev 3 -> Core South Corner Y=15.6m -> Hall 204 Shared Wall Y=18.72m -> Hall 204 South Wall Y=30.12m)",
+      "+Z": "Vertical elevation up (meters)"
+    },
+    "blender_mapping": "Global (X, Y, Z) -> Blender (X, -Y, Z) -> Three.js glTF Y-up (X, Z, Y)",
+    "building_envelope_m": {
+      "x_min": -4.2,
+      "x_max": 17.4,
+      "y_min": -2.0,
+      "y_max": 30.12
+    }
+  },
+  "elevations": {
+    "floor_g": {
+      "z_m": 0.0,
+      "clear_ceiling_m": 3.1,
+      "atrium_ceiling_m": 6.2,
+      "floor_to_floor_m": 4.0,
+      "floor_to_floor_range_m": [
+        3.8,
+        4.2
+      ],
+      "status": "VERIFIED_DATUM_ESTIMATED_HEIGHT",
+      "evidence": "#196, #205, #206, #208, #223, #326 (~20-22 stair risers from G to F1)"
+    },
+    "floor_1_ref": {
+      "z_m": 4.0,
+      "clear_ceiling_m": 2.95,
+      "floor_to_floor_m": 3.7,
+      "floor_to_floor_range_m": [
+        3.5,
+        3.9
+      ],
+      "status": "ESTIMATED",
+      "verified_functions": [
+        "Trung tam Trai nghiem Viec lam Sinh vien",
+        "Dich vu Sinh vien",
+        "Phong Tai chinh - Ke toan",
+        "Phong Marketing - Truyen thong",
+        "Phong Dao tao Dai hoc"
+      ],
+      "evidence": "#196 MAIN DIRECTORY BOARD (Left Column, Tang 1) + #350/#370 open stair riser count"
+    },
+    "floor_2": {
+      "z_m": 7.7,
+      "z_range_m": [
+        7.3,
+        8.1
+      ],
+      "lobby_clear_ceiling_m": 2.95,
+      "aurora_hall_clear_ceiling_m": 4.15,
+      "aurora_stage_z_m": 8.28,
+      "status": "ESTIMATED_ELEVATION_VERIFIED_FLUSH_THRESHOLD",
+      "evidence": "#365, #376, #377, #395, #396, v30_VID20260125112347 (zero step between Lobby F2 and Hall 204)"
+    }
+  },
+  "shared_vertical_landmarks": [
+    {
+      "id": "LM_ELEV_CORE",
+      "name": "Vertical Elevator Shaft Core (Elevators 1-2-3 + Service Door)",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 2.6,
+      "d": 15.6,
+      "z_min": 0.0,
+      "z_max": 12.2,
+      "status": "VERIFIED",
+      "evidence": "Floor G (#196, #205, #208, v13_IMG_5055) matched 1:1 with Floor 2 (#354, #376, #377): identical Left-to-Right sequence [90deg Convex Corner -> White Service Door -> Fire Escape Plan -> Elev 3 -> Elev 2 -> Elev 1] opening +X."
+    },
+    {
+      "id": "LM_COL_LINE_E",
+      "name": "East Structural Column Line (X = 9.0m, Y = 9.8m)",
+      "x": 9.0,
+      "y": 9.8,
+      "w": 0.85,
+      "d": 0.85,
+      "z_min": 0.0,
+      "z_max": 10.65,
+      "status": "VERIFIED",
+      "evidence": "Single aligned vertical structural column stack (X=9.0m, Y=9.8m) aligning Floor G Column G (North end of HSU 35 wall, #205/#223) directly beneath Floor 2 Column C2 with industrial fan at SE stairwell corner (#354/#370); exact grid offset to be laser-checked on site."
+    },
+    {
+      "id": "LM_SHARED_WALL_204",
+      "name": "Floor 2 Shared Structural Partition Wall (Sanh Tang 2 <-> Aurora Hall 204)",
+      "x": -4.2,
+      "y": 18.72,
+      "w": 16.8,
+      "d": 0.25,
+      "z_min": 7.7,
+      "z_max": 11.85,
+      "status": "VERIFIED",
+      "evidence": "Single continuous wall verified from BOTH sides: Door #1 (0204, X=10.15..11.50m, #395/v30), Pilaster L1 pier (X=8.70..9.90m, #365), Door #2 (204 EXIT, X=6.80..8.40m, #365/#396), Charlie Chaplin + 2nd mural (X=-2.10..+6.70m, #365/#396/#385), Rear Door #3 (204, X=-3.70..-2.20m, #385/#422/#442)."
+    }
+  ],
+  "spatial_adjacency_graph": {
+    "nodes": [
+      {
+        "space_id": "SP_G_LOBBY",
+        "name": "Sanh Chinh Tang G (Main Spine & Reception P.001)",
+        "floor": "G",
+        "elevation_z_m": 0.0,
+        "global_bbox_m": {
+          "x": [
+            0.0,
+            13.8
+          ],
+          "y": [
+            -2.0,
+            20.4
+          ],
+          "z": [
+            0.0,
+            3.1
+          ]
+        },
+        "orientation": "Main spine runs N-S (Y=0..20.4m) East of Elevator Core (X=0..2.6m); Street Glass Entrance to West/SW",
+        "adjacent_spaces": [
+          "SP_ELEV_SHAFT",
+          "SP_G_STAIR_ATRIUM",
+          "SP_G_SOUTH_BAY_UNKNOWN",
+          "SP_G_KATINAT_UNKNOWN"
+        ],
+        "source_evidence": [
+          "#196",
+          "#205",
+          "#206",
+          "#208",
+          "#219",
+          "#225",
+          "#228",
+          "#283",
+          "#326",
+          "#336"
+        ],
+        "verification": "VERIFIED_TOPOLOGY_ESTIMATED_DIMS"
+      },
+      {
+        "space_id": "SP_G_SOUTH_BAY_UNKNOWN",
+        "name": "Ground Floor Secondary South Foyer / Under Aurora Hall (Behind Pebble Screen)",
+        "floor": "G",
+        "elevation_z_m": 0.0,
+        "global_bbox_m": {
+          "x": [
+            -4.2,
+            17.4
+          ],
+          "y": [
+            20.4,
+            30.12
+          ],
+          "z": [
+            0.0,
+            3.1
+          ]
+        },
+        "orientation": "South of Pebble Screen & Grand Staircase (glimpsed in #159, #206 with exhibition banners; directly beneath Aurora Hall 204)",
+        "adjacent_spaces": [
+          "SP_G_LOBBY",
+          "SP_G_STAIR_ATRIUM"
+        ],
+        "source_evidence": [
+          "#159",
+          "#206",
+          "#223",
+          "#225"
+        ],
+        "verification": "UNKNOWN"
+      },
+      {
+        "space_id": "SP_F1_REF",
+        "name": "Tang 1 Reference Level (Student Services, Finance, Academic Affairs, Marketing)",
+        "floor": "1",
+        "elevation_z_m": 4.0,
+        "global_bbox_m": {
+          "x": [
+            -4.2,
+            17.4
+          ],
+          "y": [
+            0.0,
+            30.12
+          ],
+          "z": [
+            4.0,
+            7.7
+          ]
+        },
+        "orientation": "Intermediate level linked by Elevator Shaft Core (X=0..2.6m) & Grand Staircase",
+        "adjacent_spaces": [
+          "SP_ELEV_SHAFT",
+          "SP_G_STAIR_ATRIUM",
+          "SP_F2_STAIR"
+        ],
+        "source_evidence": [
+          "#196 (Main Directory Board)",
+          "#223",
+          "#326",
+          "#370"
+        ],
+        "verification": "UNKNOWN_INTERIOR_VERIFIED_EXISTENCE"
+      },
+      {
+        "space_id": "SP_F2_CENTRAL_FOYER",
+        "name": "Sanh Thang May & Cau Thang Tang 2 (Central Foyer - Chaplin Wall)",
+        "floor": "2",
+        "elevation_z_m": 7.7,
+        "global_bbox_m": {
+          "x": [
+            2.6,
+            9.6
+          ],
+          "y": [
+            6.5,
+            18.72
+          ],
+          "z": [
+            7.7,
+            10.65
+          ]
+        },
+        "orientation": "Directly above Ground Floor Main Spine; bounded West by Elevator Core (X=2.6m) and South by Shared Hall 204 Wall (Y=18.72m)",
+        "adjacent_spaces": [
+          "SP_ELEV_SHAFT",
+          "SP_F2_STAIR",
+          "SP_F2_EAST_CORRIDOR",
+          "SP_F2_WEST_ALCOVE",
+          "SP_F2_AURORA_204"
+        ],
+        "source_evidence": [
+          "#033",
+          "#354",
+          "#365",
+          "#376",
+          "#377",
+          "#396"
+        ],
+        "verification": "VERIFIED_TOPOLOGY_ESTIMATED_DIMS"
+      },
+      {
+        "space_id": "SP_F2_EAST_CORRIDOR",
+        "name": "Hanh lang Dong Tang 2 (3.0m Check-in Corridor, 2 EXITs, PCCC, Photocopier)",
+        "floor": "2",
+        "elevation_z_m": 7.7,
+        "global_bbox_m": {
+          "x": [
+            9.6,
+            12.6
+          ],
+          "y": [
+            6.5,
+            18.72
+          ],
+          "z": [
+            7.7,
+            10.65
+          ]
+        },
+        "orientation": "5-tile (3.0m) wide N-S corridor East of open stairwell, terminating South at Door #1 (0204) corner (12.6, 18.72)",
+        "adjacent_spaces": [
+          "SP_F2_CENTRAL_FOYER",
+          "SP_F2_STAIR",
+          "SP_F2_AURORA_204"
+        ],
+        "source_evidence": [
+          "#346",
+          "#350",
+          "#364",
+          "#370",
+          "#395",
+          "v30_VID20260125112347"
+        ],
+        "verification": "VERIFIED_TOPOLOGY_ESTIMATED_DIMS"
+      },
+      {
+        "space_id": "SP_F2_WEST_ALCOVE",
+        "name": "Ngach Tay Tang 2 (3.12m Narrow Alcove: Rear Door 204 <-> Room 205)",
+        "floor": "2",
+        "elevation_z_m": 7.7,
+        "global_bbox_m": {
+          "x": [
+            -4.2,
+            2.6
+          ],
+          "y": [
+            15.6,
+            18.72
+          ],
+          "z": [
+            7.7,
+            10.65
+          ]
+        },
+        "orientation": "5.2-tile (3.12m) narrow dead-end E-W alcove between Room 205/PCCC (Y=15.6m, North) and Hall 204 Rear Wall (Y=18.72m, South)",
+        "adjacent_spaces": [
+          "SP_F2_CENTRAL_FOYER",
+          "SP_F2_AURORA_204"
+        ],
+        "source_evidence": [
+          "#376",
+          "#377",
+          "#385",
+          "#422",
+          "#442"
+        ],
+        "verification": "VERIFIED_TOPOLOGY_ESTIMATED_DIMS"
+      },
+      {
+        "space_id": "SP_F2_AURORA_204",
+        "name": "Aurora Hall - Hoi Truong 204 (You Rock Studio)",
+        "floor": "2",
+        "elevation_z_m": 7.7,
+        "global_bbox_m": {
+          "x": [
+            -4.2,
+            17.4
+          ],
+          "y": [
+            18.72,
+            30.12
+          ],
+          "z": [
+            7.7,
+            11.85
+          ]
+        },
+        "orientation": "21.6m E-W x 11.4m N-S directly South of Sanh Tang 2 across Shared Wall Y=18.72m; Stage at EAST (X=13.8..17.4m, facing West -X); 108 Bleachers at WEST (X=-3.95..+0.85m, facing East +X); all 3 doors on NORTH (Audience-Left) Shared Wall",
+        "adjacent_spaces": [
+          "SP_F2_CENTRAL_FOYER",
+          "SP_F2_EAST_CORRIDOR",
+          "SP_F2_WEST_ALCOVE"
+        ],
+        "source_evidence": [
+          "#046",
+          "#048",
+          "#063",
+          "#078",
+          "#109",
+          "#112",
+          "#116",
+          "#134",
+          "#162",
+          "#395",
+          "#396",
+          "v30"
+        ],
+        "verification": "VERIFIED_TOPOLOGY_ESTIMATED_DIMS"
+      }
+    ],
+    "edges": [
+      {
+        "from": "SP_G_LOBBY",
+        "to": "SP_F2_CENTRAL_FOYER",
+        "via": "Elevators 1-2-3 Shaft (X=0..2.6, Y=0..15.6)",
+        "type": "vertical_elevator",
+        "status": "VERIFIED"
+      },
+      {
+        "from": "SP_G_LOBBY",
+        "to": "SP_F1_REF",
+        "via": "Grand Open Lotus Staircase (Y=18.5..20.2)",
+        "type": "vertical_stair",
+        "status": "VERIFIED"
+      },
+      {
+        "from": "SP_F1_REF",
+        "to": "SP_F2_CENTRAL_FOYER",
+        "via": "Central Open Staircase (X=5.8..8.8, Y=6.5..11.2)",
+        "type": "vertical_stair",
+        "status": "VERIFIED"
+      },
+      {
+        "from": "SP_F2_EAST_CORRIDOR",
+        "to": "SP_F2_AURORA_204",
+        "via": "Door #1 (0204, X=10.15..11.50, Y=18.72)",
+        "type": "horizontal_door",
+        "status": "VERIFIED"
+      },
+      {
+        "from": "SP_F2_CENTRAL_FOYER",
+        "to": "SP_F2_AURORA_204",
+        "via": "Door #2 (204 EXIT, X=6.80..8.40, Y=18.72)",
+        "type": "horizontal_door",
+        "status": "VERIFIED"
+      },
+      {
+        "from": "SP_F2_WEST_ALCOVE",
+        "to": "SP_F2_AURORA_204",
+        "via": "Rear Door #3 (204 outward swing, X=-3.70..-2.20, Y=18.72)",
+        "type": "horizontal_door",
+        "status": "VERIFIED"
+      }
+    ]
+  },
+  "zone_transforms_from_legacy_ssot": {
+    "note": "Exact rigid transformation from legacy per-zone local (x, y, z) in hsu_spatial_model.json into Global Building Coordinates (X, Y, Z)",
+    "sanh_g": {
+      "formula": "X = x, Y = y, Z = z (identity — Sanh G defines the Elevator Core global datum!)",
+      "tx": 0.0,
+      "ty": 0.0,
+      "tz": 0.0,
+      "rot_z_deg": 0.0
+    },
+    "sanh_t2": {
+      "formula": "Aligned directly onto Global Elevator Core (X=0..2.6, Y=0..15.6) & Shared Wall Y=18.72m at Z=+7.70m",
+      "z_elevation": 7.7,
+      "shared_wall_y": 18.72
+    },
+    "aurora_204": {
+      "formula": "X = 17.40 - y_local, Y = 18.72 + x_local, Z = 7.70 + z_local (Stage at East X=17.40 facing West; Audience-Left 3-door wall x_local=0 maps directly onto Shared Wall Y=18.72m!)",
+      "origin_x": 17.4,
+      "origin_y": 18.72,
+      "origin_z": 7.7,
+      "rot_z_deg": 90.0
+    }
+  }
+}

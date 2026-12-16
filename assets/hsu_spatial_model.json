@@ -1,0 +1,2732 @@
+{
+  "meta": {
+    "project": "VSCC 2027 – HSU Architectural Reconstruction & Interactive 3D Event Planner (V7)",
+    "venue": "Trường Đại học Hoa Sen – Cơ sở 08 Nguyễn Văn Tráng, Quận 1, TP.HCM",
+    "schema": "vscc-v7-calibrated-global",
+    "coordinate_system": "Global Building Coordinates (meters), Origin (0,0,0) = NW corner of Elevator Core at Z_G=0.00m",
+    "booth_standard_version": "standard-2x-v1",
+    "booth_standard_dims_m": "3.00 x 1.20 x 2.10 (3.60 m2 = 2x original small 1.50 x 1.20 m)",
+    "disclaimer": "Các kích thước chưa đo thực địa được gắn nhãn Ước tính (ESTIMATED). Hệ thống hỗ trợ lập phương án, không thay thế phê duyệt an toàn & sức chứa chính thức của HSU."
+  },
+  "v7_dimensions": {
+    "version": "v7-calibrated-global",
+    "coordinate_system": {
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "origin_desc": "NW corner of Continuous Vertical Elevator Core at Ground Floor Finished Floor (Z=0.00m)",
+      "unit": "meter",
+      "axes": {
+        "+X": "East (inward from Nguyen Van Trang St.)",
+        "+Y": "South (Atrium & Aurora 204)",
+        "+Z": "Up"
+      },
+      "x_street_glass": -5.4,
+      "x_building_east": 17.4,
+      "y_building_north": -2.0,
+      "y_building_south": 30.12,
+      "elevations": {
+        "G": 0.0,
+        "F1": 4.0,
+        "F2": 7.7,
+        "Aurora_Stage": 8.28
+      },
+      "ceilings": {
+        "G_low": 3.1,
+        "G_atrium": 6.95,
+        "F1": 2.95,
+        "F2_lobby": 2.95,
+        "Aurora": 4.15
+      }
+    },
+    "booth_standard": {
+      "specVersion": "standard-2x-v1",
+      "label": "Booth tiêu chuẩn",
+      "originalSmall": {
+        "w": 1.5,
+        "d": 1.2,
+        "h": 2.1,
+        "area": 1.8,
+        "source": "V6 booth_standard SSOT (scripts/06_build_spatial_model.py & studio/src/utils/catalog.ts)"
+      },
+      "standard": {
+        "w": 3.0,
+        "d": 1.2,
+        "h": 2.1,
+        "area": 3.6,
+        "rule": "W = 2*W0 (local front fascia axis), D = D0, H = H0, Area = 2*A0"
+      }
+    },
+    "led_screen_d": {
+      "id": "G_LED_D",
+      "floor": "G",
+      "x_min": -5.05,
+      "x_max": -1.55,
+      "y_wall": 29.85,
+      "z_bottom": 0.95,
+      "z_top": 3.3,
+      "width": 3.5,
+      "height": 2.35,
+      "depth": 0.16,
+      "facing": "NORTH (-Y)",
+      "sightline_zone": {
+        "x1": -5.15,
+        "y1": 24.8,
+        "x2": -1.45,
+        "y2": 29.85
+      },
+      "status": "VERIFIED_POSITION_ESTIMATED_SIZE"
+    },
+    "corner_c": {
+      "id": "G_CORNER_C",
+      "floor": "G",
+      "bounds": {
+        "x1": -5.4,
+        "y1": 15.6,
+        "x2": -0.4,
+        "y2": 19.75
+      },
+      "area_m2": 20.75,
+      "included_in_floor_g_total": true,
+      "note": "Trái khi từ đường bước vào / Phải ảnh 7029; 4 ô ốp xám dưới kính + 2 máy lạnh trên; không cộng trùng diện tích."
+    },
+    "service_counter_unified": {
+      "id": "G_SERVICE_COUNTER",
+      "floor": "G",
+      "bounds": {
+        "x1": 10.2,
+        "y1": 20.8,
+        "x2": 16.2,
+        "y2": 27.4
+      },
+      "brands_observed": [
+        "KATINAT (2025-2026)",
+        "GS25 (trước đó)",
+        "Lynn Coffee (thời kỳ khác)"
+      ],
+      "default_brand": "KATINAT",
+      "note": "Một hốc kiến trúc duy nhất dưới sàn tầng 1; chỉ đổi biển hiệu."
+    },
+    "floor_area_accounting": {
+      "sanh_g": {
+        "total_indoor_m2": 347.69,
+        "fixed_obstruction_m2": 21.01,
+        "circulation_proposed_m2": 118.34,
+        "research_booth_area_m2": 208.34,
+        "corner_c_subset_m2": 20.75,
+        "sidewalk_excluded": true,
+        "atrium_void_note": "Tầng G là sàn thực (lỗ thông tầng nằm trên trần Tầng 1 ở Z=+4.00m)."
+      },
+      "sanh_t2": {
+        "total_indoor_m2": 174.44,
+        "stairwell_void_excluded_m2": 12.0,
+        "fixed_obstruction_m2": 1.36,
+        "circulation_proposed_m2": 53.92,
+        "research_booth_area_m2": 119.16
+      },
+      "aurora_204": {
+        "total_indoor_m2": 238.82,
+        "fixed_obstruction_m2": 89.13,
+        "circulation_proposed_m2": 36.24,
+        "research_seating_area_m2": 113.45
+      }
+    },
+    "photo_calibration_evidence": [
+      {
+        "file": "7028.png",
+        "zone": "G_Atrium",
+        "view_direction": "West->East (Goc A: Front entrance looking inward)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "1536x865",
+        "aspect": 1.776,
+        "vp_px": [
+          697.0,
+          480.6
+        ],
+        "vp_norm": [
+          0.454,
+          0.556
+        ],
+        "lines_v_h_p": [
+          20,
+          105,
+          189
+        ]
+      },
+      {
+        "file": "7029.png",
+        "zone": "G_Atrium",
+        "view_direction": "East->West (Goc B: Inside atrium looking out to NVT street)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "1536x797",
+        "aspect": 1.927,
+        "vp_px": [
+          935.3,
+          400.6
+        ],
+        "vp_norm": [
+          0.609,
+          0.503
+        ],
+        "lines_v_h_p": [
+          86,
+          404,
+          543
+        ]
+      },
+      {
+        "file": "7029_C.png",
+        "zone": "G_Corner_C",
+        "view_direction": "Crop of 7029 (right side = Corner C gray spandrel bay)",
+        "role": "CROP_OF_7029",
+        "confidence": "REF_ONLY",
+        "resolution": "177x115",
+        "aspect": 1.539,
+        "vp_px": null,
+        "vp_norm": null,
+        "lines_v_h_p": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "file": "7029_D_LED.png",
+        "zone": "G_LED_D",
+        "view_direction": "Crop of 7029 (far left oblique edge = LED Screen D)",
+        "role": "CROP_OF_7029",
+        "confidence": "REF_ONLY",
+        "resolution": "148x294",
+        "aspect": 0.503,
+        "vp_px": null,
+        "vp_norm": null,
+        "lines_v_h_p": [
+          20,
+          0,
+          0
+        ]
+      },
+      {
+        "file": "7027.png",
+        "zone": "G_Atrium",
+        "view_direction": "West->East (Main Directory left, low passage, Col Main, GS25, Stair)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "1536x863",
+        "aspect": 1.78,
+        "vp_px": [
+          828.3,
+          349.0
+        ],
+        "vp_norm": [
+          0.539,
+          0.404
+        ],
+        "lines_v_h_p": [
+          10,
+          93,
+          222
+        ]
+      },
+      {
+        "file": "7025.png",
+        "zone": "G_Atrium",
+        "view_direction": "SW->NE (TEDx bridge, Col Main, F1 Mezzanine railing, GS25, Lotus wall)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "1536x1025",
+        "aspect": 1.499,
+        "vp_px": [
+          890.8,
+          291.9
+        ],
+        "vp_norm": [
+          0.58,
+          0.285
+        ],
+        "lines_v_h_p": [
+          20,
+          123,
+          225
+        ]
+      },
+      {
+        "file": "7026.png",
+        "zone": "G_LED_D",
+        "view_direction": "North->South (Coral pebble cutouts directly adjacent to LED Screen D)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "1536x863",
+        "aspect": 1.78,
+        "vp_px": [
+          766.0,
+          493.0
+        ],
+        "vp_norm": [
+          0.499,
+          0.571
+        ],
+        "lines_v_h_p": [
+          24,
+          43,
+          22
+        ]
+      },
+      {
+        "file": "134958.png",
+        "zone": "G_Katinat_Stair",
+        "view_direction": "West->East (Col 2 left, KATINAT counter, F1 balcony, Grand Staircase right)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "509x392",
+        "aspect": 1.298,
+        "vp_px": [
+          159.3,
+          201.4
+        ],
+        "vp_norm": [
+          0.313,
+          0.514
+        ],
+        "lines_v_h_p": [
+          26,
+          119,
+          133
+        ]
+      },
+      {
+        "file": "135118.png",
+        "zone": "G_Stair_Lotus",
+        "view_direction": "North->South (Grand Staircase foot, Blue Lotus mural, Coral pebble cutouts)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "1556x1092",
+        "aspect": 1.425,
+        "vp_px": [
+          271.4,
+          469.8
+        ],
+        "vp_norm": [
+          0.174,
+          0.43
+        ],
+        "lines_v_h_p": [
+          45,
+          208,
+          334
+        ]
+      },
+      {
+        "file": "196_20260125_111158.jpg",
+        "zone": "G_Elev_Core",
+        "view_direction": "SE->NW (Main Directory Board, Core chrome corner, Elevators 3-2-1, Front glass left)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "2048x1536",
+        "aspect": 1.333,
+        "vp_px": [
+          824.9,
+          514.8
+        ],
+        "vp_norm": [
+          0.403,
+          0.335
+        ],
+        "lines_v_h_p": [
+          34,
+          35,
+          114
+        ]
+      },
+      {
+        "file": "206_20260125_111322.jpg",
+        "zone": "G_Inner_Atrium",
+        "view_direction": "NE->SW (Under 600mm ceiling looking to Stair, Coral, LED D, Col Main, Front glass)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "2048x1536",
+        "aspect": 1.333,
+        "vp_px": [
+          799.0,
+          499.2
+        ],
+        "vp_norm": [
+          0.39,
+          0.325
+        ],
+        "lines_v_h_p": [
+          7,
+          29,
+          190
+        ]
+      },
+      {
+        "file": "223_20260125_112130.jpg",
+        "zone": "G_Inner_Atrium",
+        "view_direction": "NE->SW (Grand Stair landing, sofa, Col Main 3 stripes, Front glass right)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "2048x1536",
+        "aspect": 1.333,
+        "vp_px": [
+          730.0,
+          556.9
+        ],
+        "vp_norm": [
+          0.356,
+          0.363
+        ],
+        "lines_v_h_p": [
+          24,
+          36,
+          154
+        ]
+      },
+      {
+        "file": "225_IMG_0099.jpg",
+        "zone": "G_Katinat_UnderStair",
+        "view_direction": "NW->SE (HSU 35 wall, Col 2, KATINAT + EXIT, Walnut under-stair door, Stair)",
+        "role": "INDEPENDENT",
+        "confidence": "HIGH",
+        "resolution": "2048x1536",
+        "aspect": 1.333,
+        "vp_px": [
+          1071.1,
+          1099.4
+        ],
+        "vp_norm": [
+          0.523,
+          0.716
+        ],
+        "lines_v_h_p": [
+          74,
+          485,
+          691
+        ]
+      }
+    ],
+    "v6_vs_v7_dimensions": [
+      {
+        "metric": "Bề ngang mặt tiền sảnh G (3 nhịp kính + 2 trụ, N-S)",
+        "v6": "5.80 m (chỉ 1 nhịp hẹp!)",
+        "v7": "14.52 m (Y=15.60..30.12)",
+        "status": "ESTIMATED",
+        "source": "7028, 7029, tỷ lệ 3 nhịp kính khớp lưới cột dưới HT 204",
+        "error_note": "±0.6 m; cần đo laser thực địa"
+      },
+      {
+        "metric": "Vị trí trục mặt tiền kính đường Nguyễn Văn Tráng",
+        "v6": "X = -4.20 m",
+        "v7": "X = -5.40 m",
+        "status": "ESTIMATED",
+        "source": "7028, 7029, #196, #206 đếm mạch gạch + LED D + vách cam",
+        "error_note": "±0.5 m; cần đo khoảng cách kính -> Bảng chỉ dẫn"
+      },
+      {
+        "metric": "Chiều rộng thông thủy cụm cửa kính trượt chính",
+        "v6": "2.60 m (Y=16.70..19.30)",
+        "v7": "2.65 m (Y=21.55..24.20, trong nhịp giữa 4.55m)",
+        "status": "ESTIMATED",
+        "source": "7029 nhịp cửa giữa (lệch nhẹ về phía Nam của tổng 14.52m)",
+        "error_note": "±0.20 m; cần đo mép thông thủy cửa trượt"
+      },
+      {
+        "metric": "Khoảng cách từ mặt kính chính tới mặt cột chính (Col_Main)",
+        "v6": "6.15 m (cột đặt sai trục)",
+        "v7": "7.60 m (X=-5.40 -> +2.20)",
+        "status": "ESTIMATED",
+        "source": "7028 (4 chu kỳ gạch tối), 7029, #206, #223",
+        "error_note": "±0.5 m; cần đo thực tế"
+      },
+      {
+        "metric": "Khoảng cách từ mặt kính chính tới bậc đầu cầu thang lớn",
+        "v6": "7.80 m",
+        "v7": "8.70 m (X=-5.40 -> +3.30)",
+        "status": "ESTIMATED",
+        "source": "7028, 7029, 135118, LED D (3.5m) + vách cam (4.8m)",
+        "error_note": "±0.6 m"
+      },
+      {
+        "metric": "Khu vực Góc C (trái khi từ ngoài vào / phải ảnh 7029)",
+        "v6": "0 m² (bị tường giả g_west_marb_n chặn kín!)",
+        "v7": "4.15 m (N-S) × 5.00 m (W-E) = 20.75 m² (nằm TRONG tổng sảnh G)",
+        "status": "VERIFIED_LOC / ESTIMATED_DIM",
+        "source": "7029, 7029_C, HSU_Sanh_G_v3.pdf",
+        "error_note": "Sàn mở hoàn toàn, xếp thử được booth; không cộng 2 lần"
+      },
+      {
+        "metric": "Màn hình LED D (phải khi vào / mép trái ảnh 7029)",
+        "v6": "CHƯA DỰNG (thiếu hoàn toàn)",
+        "v7": "1 màn duy nhất: X=-5.05..-1.55, Y=29.85, W=3.50m × H=2.35m, đáy Z=0.95m, quay mặt Bắc (-Y)",
+        "status": "VERIFIED_LOC / ESTIMATED_DIM",
+        "source": "Xác nhận chủ dự án + 7029_D_LED, 7028, 7026",
+        "error_note": "Không đo trực tiếp từ ảnh xiên 7029_D_LED; cần đo thước"
+      },
+      {
+        "metric": "Khoảng trống giữa Cột chính và tường trái (lối dưới tầng lửng)",
+        "v6": "Không rõ ràng (bị nén)",
+        "v7": "4.25 m (Y=15.60..19.85, trần thấp 3.10m)",
+        "status": "ESTIMATED",
+        "source": "7028, 7027, 7025 (6-7 gạch 600mm + viền)",
+        "error_note": "±0.35 m"
+      },
+      {
+        "metric": "Khoảng rộng sảnh mở giữa mặt kính/thang (từ Col_Main tới tường Nam)",
+        "v6": "3.0 m",
+        "v7": "9.15 m (Y=20.75..29.90)",
+        "status": "ESTIMATED",
+        "source": "7028, 7029 (nhịp giữa + trụ S + nhịp Nam)",
+        "error_note": "±0.5 m"
+      },
+      {
+        "metric": "Quầy dịch vụ dưới tầng lửng (KATINAT / GS25 / Lynn Coffee)",
+        "v6": "Đặt ở Y=16.2..21.2 (chồng lên trục lối đi)",
+        "v7": "1 hốc kiến trúc duy nhất tại X=10.2..16.2, Y=20.8..27.4 dưới sàn tầng 1, đổi biển hiệu được",
+        "status": "VERIFIED_LOC / ESTIMATED_DIM",
+        "source": "134958, 7028, 7027, 7025, #225",
+        "error_note": "Không dựng tách nhiều quán"
+      },
+      {
+        "metric": "Cao độ trần cao thông tầng / trần thấp dưới tầng lửng",
+        "v6": "6.95 m / 3.10 m",
+        "v7": "6.95 m [E] / 3.10 m [E]",
+        "status": "ESTIMATED",
+        "source": "7028, 7025, #196, #206",
+        "error_note": "±0.25 m"
+      },
+      {
+        "metric": "Cao độ các sàn G / Tầng 1 / Tầng 2 (Hội trường 204)",
+        "v6": "0.00 / +4.00 / +7.70 m",
+        "v7": "0.00 / +4.00 [E] / +7.70 m [E]",
+        "status": "ESTIMATED",
+        "source": "Đếm 21 bậc thang G->F1 & 20 bậc F1->F2",
+        "error_note": "±0.25 m mỗi tầng"
+      },
+      {
+        "metric": "Cầu thang lớn G -> Tầng 1 (rộng, bậc, chiếu nghỉ)",
+        "v6": "Rộng 1.85m, 21 bậc (10+11), chiếu nghỉ 1.1m tại Y=19.35",
+        "v7": "Rộng 2.10m [E], 21 bậc (10+11), chiếu nghỉ 1.10m, dải LED bậc, tại Y=27.75..29.85, X=3.30..10.00",
+        "status": "VERIFIED_TOPOLOGY / ESTIMATED_DIM",
+        "source": "134958, 135118, 7028, #206, #223, #225",
+        "error_note": "Chỉ nối G lên Tầng 1, không nối thẳng 204"
+      },
+      {
+        "metric": "Sảnh Tầng 2 (Sảnh trung tâm + hành lang Đông + hốc Tây)",
+        "v6": "10.0m × 12.1m + hốc 6.8×3.12m (Z=+7.70m)",
+        "v7": "Giữ nguyên trục đã khớp ảnh #365/#376/#395/#396, hốc Tây kéo sát mặt dựng X=-5.40m",
+        "status": "ESTIMATED",
+        "source": "#350, #365, #376, #385, #395, #396, #422",
+        "error_note": "±0.4 m; trừ lỗ thang 12.0 m²"
+      },
+      {
+        "metric": "Hội trường Aurora 204 (lòng phòng, sân khấu, 3 cửa, 108 ghế bậc)",
+        "v6": "21.60 × 11.40 m, sân khấu sâu 3.40m cao 0.58m, 3 cửa mở thông tường chung Y=18.72m",
+        "v7": "Giữ nguyên hình học đã kiểm chứng #046/#078/#112/#162/#395/#396, khớp đồng trục ngay phía trên sảnh G",
+        "status": "ESTIMATED",
+        "source": "#046, #048, #063, #078, #112, #162, v30",
+        "error_note": "±0.4 m"
+      }
+    ]
+  },
+  "zones": {
+    "sanh_g": {
+      "id": "sanh_g",
+      "name": "Sảnh chính Tầng G – 08 Nguyễn Văn Tráng (V7 Hiệu chỉnh)",
+      "short_name": "Sảnh G",
+      "floor": "Tầng G (Z = 0.00 m)",
+      "floor_elevation_m": 0.0,
+      "ceiling_height_m": 3.1,
+      "atrium_height_m": 6.95,
+      "bounds": {
+        "minX": -5.4,
+        "maxX": 16.4,
+        "minY": -2.0,
+        "maxY": 30.0,
+        "w": 21.8,
+        "d": 32.0
+      },
+      "scale_note": "Mặt tiền 3 nhịp kính rộng ~14.52m [E] (Góc C + Cửa trượt + Kính Nam), sâu ~7.6m tới Cột chính & ~8.7m tới chân thang. Đã loại vỉa hè khỏi sàn trong nhà.",
+      "north_arrow_label": "Bắc (-Y): Lễ tân P.001 / Thang máy",
+      "south_label": "Nam (+Y): LED D / Vách cam / Hoa Sen / Cầu thang lớn",
+      "area_accounting": {
+        "total_indoor_m2": 347.69,
+        "fixed_obstruction_m2": 21.01,
+        "circulation_proposed_m2": 118.34,
+        "research_booth_area_m2": 208.34,
+        "corner_c_subset_m2": 20.75,
+        "sidewalk_excluded": true,
+        "atrium_void_note": "Tầng G là sàn thực (lỗ thông tầng nằm trên trần Tầng 1 ở Z=+4.00m)."
+      },
+      "floor_polygons": [
+        {
+          "id": "fl_g_spine",
+          "label": "Sảnh Thang máy & Hành lang trong",
+          "points": [
+            [
+              2.6,
+              0.0
+            ],
+            [
+              9.52,
+              0.0
+            ],
+            [
+              9.52,
+              15.6
+            ],
+            [
+              2.6,
+              15.6
+            ]
+          ],
+          "fill": "#f4efe6",
+          "status": "estimated"
+        },
+        {
+          "id": "fl_g_atrium",
+          "label": "Sảnh Thông tầng 3 nhịp (gồm Góc C)",
+          "points": [
+            [
+              -5.4,
+              15.6
+            ],
+            [
+              9.52,
+              15.6
+            ],
+            [
+              9.52,
+              29.9
+            ],
+            [
+              -5.4,
+              29.9
+            ]
+          ],
+          "fill": "#f7f3eb",
+          "status": "estimated"
+        },
+        {
+          "id": "fl_g_corner_c",
+          "label": "Góc C (thuộc Sảnh trước, không cộng 2 lần)",
+          "points": [
+            [
+              -5.4,
+              15.6
+            ],
+            [
+              -0.4,
+              15.6
+            ],
+            [
+              -0.4,
+              19.75
+            ],
+            [
+              -5.4,
+              19.75
+            ]
+          ],
+          "fill": "#fef3e7",
+          "status": "verified"
+        },
+        {
+          "id": "fl_g_svc",
+          "label": "Khu trước Quầy dịch vụ (KATINAT/GS25)",
+          "points": [
+            [
+              9.52,
+              20.75
+            ],
+            [
+              13.4,
+              20.75
+            ],
+            [
+              13.4,
+              27.55
+            ],
+            [
+              9.52,
+              27.55
+            ]
+          ],
+          "fill": "#f3ece1",
+          "status": "estimated"
+        }
+      ],
+      "architecture": [
+        {
+          "id": "G_ELEV_CORE",
+          "type": "elevator_core",
+          "label": "Lõi Thang máy 1-2-3 + Bảng chỉ dẫn chính",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 2.52,
+          "d": 15.6,
+          "h": 12.2,
+          "status": "verified",
+          "evidence": "#196, #205, 7027, 7028"
+        },
+        {
+          "id": "G_P001_DESK",
+          "type": "reception",
+          "label": "Quầy Lễ tân P.001 (Vách kính)",
+          "x": 0.2,
+          "y": -2.0,
+          "w": 9.32,
+          "d": 2.0,
+          "h": 3.1,
+          "status": "estimated",
+          "evidence": "#205, #228"
+        },
+        {
+          "id": "G_COL_1",
+          "type": "column",
+          "label": "Cột đá G (thẳng trục Cột C2 Tầng 2)",
+          "x": 9.0,
+          "y": 9.8,
+          "w": 0.85,
+          "d": 0.85,
+          "h": 10.65,
+          "status": "verified",
+          "evidence": "#205, #223, #354"
+        },
+        {
+          "id": "G_COL_MAIN",
+          "type": "column",
+          "label": "Cột chính Thông tầng (đỡ cầu TEDx, 3 kẻ ngang)",
+          "x": 2.2,
+          "y": 19.85,
+          "w": 0.9,
+          "d": 0.9,
+          "h": 6.95,
+          "status": "verified",
+          "evidence": "7028, 7027, 7025, #206, #223"
+        },
+        {
+          "id": "G_COL_2",
+          "type": "column",
+          "label": "Cột cạnh Quầy dịch vụ & Tường HSU 35",
+          "x": 9.0,
+          "y": 19.85,
+          "w": 0.9,
+          "d": 0.9,
+          "h": 6.95,
+          "status": "verified",
+          "evidence": "134958, #225, 7025"
+        },
+        {
+          "id": "G_PIER_N",
+          "type": "column",
+          "label": "Trụ mặt tiền Bắc (giữa Góc C & Cửa chính)",
+          "x": -5.4,
+          "y": 19.75,
+          "w": 0.45,
+          "d": 0.85,
+          "h": 6.95,
+          "status": "verified",
+          "evidence": "7029, 7029_C"
+        },
+        {
+          "id": "G_PIER_S",
+          "type": "column",
+          "label": "Trụ mặt tiền Nam (giữa Cửa chính & Kính Nam)",
+          "x": -5.4,
+          "y": 25.15,
+          "w": 0.45,
+          "d": 0.85,
+          "h": 6.95,
+          "status": "verified",
+          "evidence": "7029"
+        },
+        {
+          "id": "G_GRAND_STAIR",
+          "type": "staircase",
+          "label": "Cầu thang lớn G -> Tầng 1 (21 bậc + đèn bậc)",
+          "x": 3.3,
+          "y": 27.6,
+          "w": 6.75,
+          "d": 2.3,
+          "h": 4.0,
+          "status": "verified",
+          "evidence": "7028, 134958, 135118, #206, #223, #225"
+        },
+        {
+          "id": "G_SERVICE_ALCOVE",
+          "type": "service_counter",
+          "label": "Hốc Quầy dịch vụ duy nhất (KATINAT / GS25 / Lynn Coffee)",
+          "x": 12.8,
+          "y": 20.75,
+          "w": 3.5,
+          "d": 6.85,
+          "h": 3.55,
+          "status": "verified",
+          "evidence": "134958, 7028, 7027, #225"
+        },
+        {
+          "id": "G_LED_D",
+          "type": "led_screen",
+          "label": "Màn hình LED D (1 màn duy nhất, quay mặt Bắc -Y)",
+          "x": -5.05,
+          "y": 29.68,
+          "w": 3.5,
+          "d": 0.24,
+          "h": 2.35,
+          "status": "verified",
+          "evidence": "Xác nhận CĐT, 7029_D_LED, 7028, 7026"
+        },
+        {
+          "id": "G_HSU35_WALL",
+          "type": "mural",
+          "label": "Tường xanh ĐH Hoa Sen 35 năm + Cửa trắng",
+          "x": 9.52,
+          "y": 10.68,
+          "w": 0.24,
+          "d": 9.17,
+          "h": 3.1,
+          "status": "verified",
+          "evidence": "7028, 7027, #205, #225"
+        },
+        {
+          "id": "G_CORAL_WALL",
+          "type": "mural",
+          "label": "Vách cam hữu cơ 3D + Mảng xanh Hoa Sen",
+          "x": -1.55,
+          "y": 29.82,
+          "w": 17.8,
+          "d": 0.24,
+          "h": 6.95,
+          "status": "verified",
+          "evidence": "7028, 7026, 135118, #206"
+        }
+      ],
+      "keep_clear_zones": [
+        {
+          "id": "KC_G_MAIN_DOOR",
+          "label": "Lối cửa kính trượt chính (2.65m)",
+          "x": -5.4,
+          "y": 21.45,
+          "w": 3.6,
+          "d": 2.85,
+          "reason": "Luồng đón khách chính từ đường Nguyễn Văn Tráng (dự kiến)",
+          "kind": "circulation"
+        },
+        {
+          "id": "KC_G_ELEV_APRON",
+          "label": "Vùng đợi Thang máy 1-2-3 & Bảng chỉ dẫn",
+          "x": 2.52,
+          "y": 0.4,
+          "w": 2.4,
+          "d": 15.2,
+          "reason": "Luồng lên/xuống thang máy phục vụ toàn trường (dự kiến)",
+          "kind": "circulation"
+        },
+        {
+          "id": "KC_G_LEFT_PASS",
+          "label": "Hành lang dưới tầng lửng TEDx -> Sảnh trong",
+          "x": 2.55,
+          "y": 15.65,
+          "w": 4.5,
+          "d": 4.15,
+          "reason": "Trục kết nối từ Sảnh trước vào Thang máy & WC (dự kiến)",
+          "kind": "circulation"
+        },
+        {
+          "id": "KC_G_STAIR_FOOT",
+          "label": "Vùng tiếp cận chân Cầu thang lớn",
+          "x": 1.65,
+          "y": 27.3,
+          "w": 1.75,
+          "d": 2.55,
+          "reason": "An toàn lên xuống cầu thang bộ lên Tầng 1 (dự kiến)",
+          "kind": "circulation"
+        },
+        {
+          "id": "KC_G_LED_D_SIGHT",
+          "label": "Vùng tầm nhìn Màn hình LED D",
+          "x": -5.15,
+          "y": 25.0,
+          "w": 3.7,
+          "d": 4.65,
+          "reason": "Tránh đặt booth cao che chắn tầm nhìn màn LED D trong sảnh",
+          "kind": "led_sightline"
+        },
+        {
+          "id": "KC_G_WC_PCCC",
+          "label": "Lối WC, PCCC & Cửa thoát hiểm Đông",
+          "x": 9.52,
+          "y": 6.8,
+          "w": 2.68,
+          "d": 3.0,
+          "reason": "Không che chắn tủ PCCC & lối WC cố định",
+          "kind": "safety"
+        },
+        {
+          "id": "KC_G_KATINAT_Q",
+          "label": "Khu chờ & phục vụ Quầy dịch vụ",
+          "x": 10.1,
+          "y": 20.8,
+          "w": 2.7,
+          "d": 6.75,
+          "reason": "Giữ lối hoạt động của quầy dịch vụ HSU (dự kiến)",
+          "kind": "circulation"
+        }
+      ],
+      "dimensions": [
+        {
+          "x1": -5.4,
+          "y1": 15.6,
+          "x2": -5.4,
+          "y2": 30.0,
+          "label": "~14.40 m [E] (3 nhịp kính)",
+          "status": "estimated"
+        },
+        {
+          "x1": -5.4,
+          "y1": 22.8,
+          "x2": 2.2,
+          "y2": 22.8,
+          "label": "~7.60 m [E] (Kính -> Cột chính)",
+          "status": "estimated"
+        },
+        {
+          "x1": -5.4,
+          "y1": 28.7,
+          "x2": 3.3,
+          "y2": 28.7,
+          "label": "~8.70 m [E] (Kính -> Chân thang)",
+          "status": "estimated"
+        },
+        {
+          "x1": -5.05,
+          "y1": 29.55,
+          "x2": -1.55,
+          "y2": 29.55,
+          "label": "LED D ~3.50 m [E]",
+          "status": "estimated"
+        },
+        {
+          "x1": 2.52,
+          "y1": 17.7,
+          "x2": 2.52,
+          "y2": 19.85,
+          "label": "Lối trái ~4.25 m [E]",
+          "status": "estimated"
+        }
+      ],
+      "scenarios": {
+        "option_a_recommended": {
+          "name": "Phương án A – Đề xuất V7 (10 Booth chuẩn 3.0×1.2m · 0 va chạm)",
+          "description": "Phân bổ 10 booth tiêu chuẩn (3.00×1.20m = 3.60m²/booth) tại Góc C, Sảnh thông tầng và Sảnh thang máy; giữ thông cửa chính, lối trái, chân thang và vùng tầm nhìn LED D.",
+          "items": [
+            {
+              "id": "g_v7_b01",
+              "type": "booth_standard",
+              "label": "Booth G01",
+              "boothCode": "G01",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": -4.95,
+              "y": 15.85,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 0,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Vị trí Góc C (sát vách đá Bắc, quay mặt Nam ra sảnh trước)"
+            },
+            {
+              "id": "g_v7_b02",
+              "type": "booth_standard",
+              "label": "Booth G02",
+              "boothCode": "G02",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": -1.15,
+              "y": 15.85,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 0,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Khu vực Góc C mở rộng trước Bảng chỉ dẫn (lùi 0.25m)"
+            },
+            {
+              "id": "g_v7_b03",
+              "type": "booth_standard",
+              "label": "Booth G03",
+              "boothCode": "G03",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": -1.35,
+              "y": 22.25,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Giữa sảnh thông tầng, quay mặt Bắc về lối chính"
+            },
+            {
+              "id": "g_v7_b04",
+              "type": "booth_standard",
+              "label": "Booth G04",
+              "boothCode": "G04",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": -1.4,
+              "y": 26.5,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Khu trưng bày trước vách cam hữu cơ (không che LED D & chân thang)"
+            },
+            {
+              "id": "g_v7_b05",
+              "type": "booth_standard",
+              "label": "Booth G05",
+              "boothCode": "G05",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 4.35,
+              "y": 21.25,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Trục thông tầng giữa Cột chính & Cột Quầy dịch vụ"
+            },
+            {
+              "id": "g_v7_b06",
+              "type": "booth_standard",
+              "label": "Booth G06",
+              "boothCode": "G06",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 4.35,
+              "y": 24.25,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 0,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Trục giữa sảnh thông tầng trước cầu thang lớn"
+            },
+            {
+              "id": "g_v7_b07",
+              "type": "booth_standard",
+              "label": "Booth G07",
+              "boothCode": "G07",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.15,
+              "y": 1.7,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Sảnh thang máy phía Bắc (cạnh lễ tân P.001, quay mặt Tây)"
+            },
+            {
+              "id": "g_v7_b08",
+              "type": "booth_standard",
+              "label": "Booth G08",
+              "boothCode": "G08",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.15,
+              "y": 4.85,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Sảnh thang máy giữa (trước thang máy 2, quay mặt Tây)"
+            },
+            {
+              "id": "g_v7_b09",
+              "type": "booth_standard",
+              "label": "Booth G09",
+              "boothCode": "G09",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.15,
+              "y": 11.9,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Dọc tường xanh HSU 35 năm (giữa Cột G & Hành lang trái)"
+            },
+            {
+              "id": "g_v7_b10",
+              "type": "booth_standard",
+              "label": "Booth G10",
+              "boothCode": "G10",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.15,
+              "y": 15.25,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#ee8e3d",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Dọc tường xanh HSU 35 năm (cuối hành lang dưới tầng lửng)"
+            },
+            {
+              "id": "g_v7_st1",
+              "type": "standee",
+              "label": "Standee Chỉ dẫn Lên Tầng 2 / 204",
+              "x": 1.4,
+              "y": 19.65,
+              "z": 0.0,
+              "w": 0.8,
+              "d": 0.4,
+              "h": 2.0,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "branding",
+              "verification": "PROPOSED_2027",
+              "meta": "Standee điều hướng cạnh Cột chính"
+            },
+            {
+              "id": "g_v7_btc",
+              "type": "btc_desk",
+              "label": "Bàn Hỗ trợ BTC (Sảnh G)",
+              "x": -4.6,
+              "y": 18.45,
+              "z": 0.0,
+              "w": 1.6,
+              "d": 0.75,
+              "h": 0.78,
+              "rot": 0,
+              "color": "#d97706",
+              "layer": "checkin",
+              "verification": "PROPOSED_2027",
+              "meta": "Bàn trực điều phối BTC gần Góc C"
+            }
+          ]
+        },
+        "option_b_migrated_v6": {
+          "name": "Phương án B – Quy đổi từ V6 giữ nguyên tâm (để rà soát xung đột)",
+          "description": "Mở rộng ngang ×2 quanh tâm gốc các booth V6 (không tự ý xóa/dịch chuyển). Phát hiện 14 xung đột cần xử lý thủ công hoặc chọn Phương án A.",
+          "items": [
+            {
+              "id": "g_b01",
+              "type": "booth_standard",
+              "label": "Booth G01",
+              "boothCode": "G01",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.2,
+              "y": 0.55,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#ea580c",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-A Tường Đông-Bắc (1.8 m² tham khảo)",
+              "meta": "Khu G-A Tường Đông-Bắc (1.8 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b02",
+              "type": "booth_standard",
+              "label": "Booth G02",
+              "boothCode": "G02",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.2,
+              "y": 2.15,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#ea580c",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-A Tường Đông-Bắc (1.8 m² tham khảo)",
+              "meta": "Khu G-A Tường Đông-Bắc (1.8 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b03",
+              "type": "booth_standard",
+              "label": "Booth G03",
+              "boothCode": "G03",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.2,
+              "y": 3.75,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#ea580c",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-A Tường Đông-Bắc (1.8 m² tham khảo)",
+              "meta": "Khu G-A Tường Đông-Bắc (1.8 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b04",
+              "type": "booth_standard",
+              "label": "Booth G04",
+              "boothCode": "G04",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.2,
+              "y": 5.35,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#ea580c",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-A Tường Đông-Bắc (1.8 m² tham khảo)",
+              "meta": "Khu G-A Tường Đông-Bắc (1.8 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b05",
+              "type": "booth_standard",
+              "label": "Booth G05",
+              "boothCode": "G05",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.35,
+              "y": 11.05,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#f97316",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-B Vách HSU 35 năm (1.8 m² tham khảo)",
+              "meta": "Khu G-B Vách HSU 35 năm (1.8 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b06",
+              "type": "booth_standard",
+              "label": "Booth G06",
+              "boothCode": "G06",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.35,
+              "y": 12.7,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#f97316",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-B Vách HSU 35 năm (1.8 m² tham khảo)",
+              "meta": "Khu G-B Vách HSU 35 năm (1.8 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b07",
+              "type": "booth_standard",
+              "label": "Booth G07",
+              "boothCode": "G07",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 7.35,
+              "y": 14.35,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#f97316",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-B Vách HSU 35 năm (1.8 m² tham khảo)",
+              "meta": "Khu G-B Vách HSU 35 năm (1.8 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b08",
+              "type": "booth_standard",
+              "label": "Booth G08",
+              "boothCode": "G08",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 3.1,
+              "y": 18.0,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#d97706",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-C Gầm Cầu thang (1.65 m² - cần xin HSU dời 2 sofa)",
+              "meta": "Khu G-C Gầm Cầu thang (1.65 m² - cần xin HSU dời 2 sofa)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b09",
+              "type": "booth_standard",
+              "label": "Booth G09",
+              "boothCode": "G09",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 4.7,
+              "y": 18.0,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#d97706",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-C Gầm Cầu thang (1.65 m² - cần xin HSU dời 2 sofa)",
+              "meta": "Khu G-C Gầm Cầu thang (1.65 m² - cần xin HSU dời 2 sofa)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b10",
+              "type": "booth_standard",
+              "label": "Booth G10",
+              "boothCode": "G10",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 6.3,
+              "y": 18.0,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#d97706",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-C Gầm Cầu thang (1.65 m² - cần xin HSU dời 2 sofa)",
+              "meta": "Khu G-C Gầm Cầu thang (1.65 m² - cần xin HSU dời 2 sofa)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b11",
+              "type": "booth_standard",
+              "label": "Booth G11",
+              "boothCode": "G11",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": -2.55,
+              "y": 19.75,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#ea580c",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-D Cạnh Vách hồng đục lỗ (1.8 m² tham khảo)",
+              "meta": "Khu G-D Cạnh Vách hồng đục lỗ (1.8 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_b12",
+              "type": "booth_standard",
+              "label": "Booth G12",
+              "boothCode": "G12",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": -0.75,
+              "y": 19.75,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#ea580c",
+              "layer": "ground_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": false,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Khu G-D Cạnh Vách hồng đục lỗ (1.8 m² tham khảo)",
+              "meta": "Khu G-D Cạnh Vách hồng đục lỗ (1.8 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "g_st01",
+              "type": "standee",
+              "label": "Standee Định hướng Sảnh G",
+              "x": 5.5,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.8,
+              "d": 0.4,
+              "h": 2.0,
+              "rot": 0,
+              "color": "#0284c7",
+              "layer": "branding",
+              "verification": "PROPOSED_2027",
+              "meta": "Standee 80x200cm chỉ dẫn lên Tầng 2 & Aurora Hall 204"
+            }
+          ]
+        }
+      }
+    },
+    "sanh_t2": {
+      "id": "sanh_t2",
+      "name": "Sảnh Hội trường Tầng 2 (Z = +7.70 m)",
+      "short_name": "Sảnh T2",
+      "floor": "Tầng 2 (Z = +7.70 m [E])",
+      "floor_elevation_m": 7.7,
+      "ceiling_height_m": 2.95,
+      "bounds": {
+        "minX": -5.4,
+        "maxX": 12.6,
+        "minY": 0.0,
+        "maxY": 18.84,
+        "w": 18.0,
+        "d": 18.84
+      },
+      "scale_note": "Liên thông trực tiếp với Hội trường Aurora 204 qua tường chung Y=18.72m (3 cửa mở thông); đã trừ lỗ thang bộ 12.00 m².",
+      "north_arrow_label": "Bắc (-Y): Thang máy & Sảnh chờ",
+      "south_label": "Nam (+Y): Tường chung Hội trường Aurora 204",
+      "area_accounting": {
+        "total_indoor_m2": 174.44,
+        "stairwell_void_excluded_m2": 12.0,
+        "fixed_obstruction_m2": 1.36,
+        "circulation_proposed_m2": 53.92,
+        "research_booth_area_m2": 119.16
+      },
+      "floor_polygons": [
+        {
+          "id": "fl_t2_elev",
+          "label": "Hành lang Thang máy T2",
+          "points": [
+            [
+              2.6,
+              0.0
+            ],
+            [
+              5.8,
+              0.0
+            ],
+            [
+              5.8,
+              10.2
+            ],
+            [
+              2.6,
+              10.2
+            ]
+          ],
+          "fill": "#f4efe6",
+          "status": "estimated"
+        },
+        {
+          "id": "fl_t2_north",
+          "label": "Sảnh Bắc (trước ô thang)",
+          "points": [
+            [
+              5.8,
+              0.0
+            ],
+            [
+              8.8,
+              0.0
+            ],
+            [
+              8.8,
+              6.2
+            ],
+            [
+              5.8,
+              6.2
+            ]
+          ],
+          "fill": "#f4efe6",
+          "status": "estimated"
+        },
+        {
+          "id": "fl_t2_east_n",
+          "label": "Hành lang Check-in Đông",
+          "points": [
+            [
+              8.8,
+              6.2
+            ],
+            [
+              12.6,
+              6.2
+            ],
+            [
+              12.6,
+              10.2
+            ],
+            [
+              8.8,
+              10.2
+            ]
+          ],
+          "fill": "#f4efe6",
+          "status": "estimated"
+        },
+        {
+          "id": "fl_t2_central",
+          "label": "Sảnh Trung tâm Tầng 2",
+          "points": [
+            [
+              2.6,
+              10.2
+            ],
+            [
+              12.6,
+              10.2
+            ],
+            [
+              12.6,
+              18.6
+            ],
+            [
+              2.6,
+              18.6
+            ]
+          ],
+          "fill": "#f7f3eb",
+          "status": "estimated"
+        },
+        {
+          "id": "fl_t2_alcove",
+          "label": "Hốc Tây (Phòng 205 & Cửa hậu #3)",
+          "points": [
+            [
+              -5.4,
+              15.6
+            ],
+            [
+              2.6,
+              15.6
+            ],
+            [
+              2.6,
+              18.6
+            ],
+            [
+              -5.4,
+              18.6
+            ]
+          ],
+          "fill": "#f4efe6",
+          "status": "estimated"
+        }
+      ],
+      "architecture": [
+        {
+          "id": "F2_ELEV_CORE",
+          "type": "elevator_core",
+          "label": "Lõi Thang máy 1-2-3 & Tủ PCCC",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 2.52,
+          "d": 15.6,
+          "h": 2.95,
+          "status": "verified",
+          "evidence": "#354, #376, #377"
+        },
+        {
+          "id": "F2_RM205",
+          "type": "room_block",
+          "label": "Phòng học 205 (Nội thất UNKNOWN)",
+          "x": -5.4,
+          "y": 11.0,
+          "w": 5.4,
+          "d": 4.6,
+          "h": 2.95,
+          "status": "unknown",
+          "evidence": "#376, #442"
+        },
+        {
+          "id": "F2_STAIR_VOID",
+          "type": "staircase",
+          "label": "Ô cầu thang bộ Tầng 1 <-> Tầng 2 <-> Tầng 3 (trừ 12.0 m²)",
+          "x": 5.8,
+          "y": 6.2,
+          "w": 3.0,
+          "d": 4.0,
+          "h": 2.95,
+          "status": "verified",
+          "evidence": "#350, #370"
+        },
+        {
+          "id": "F2_COL_C2",
+          "type": "column",
+          "label": "Cột C2 (thẳng trục Cột G) + Quạt công nghiệp",
+          "x": 9.0,
+          "y": 9.8,
+          "w": 0.85,
+          "d": 0.85,
+          "h": 2.95,
+          "status": "verified",
+          "evidence": "#354, #395"
+        },
+        {
+          "id": "F2_COL_HSU",
+          "type": "column",
+          "label": "Cột thương hiệu HSU (Tây cầu thang)",
+          "x": 4.8,
+          "y": 7.2,
+          "w": 0.8,
+          "d": 0.8,
+          "h": 2.95,
+          "status": "verified",
+          "evidence": "#354, #377"
+        },
+        {
+          "id": "F2_CHAPLIN",
+          "type": "mural",
+          "label": "Tường chung Y=18.72m (Tranh Charlie Chaplin + 3 Cửa 204)",
+          "x": -5.4,
+          "y": 18.6,
+          "w": 18.0,
+          "d": 0.24,
+          "h": 2.95,
+          "status": "verified",
+          "evidence": "#365, #385, #395, #396, #422"
+        }
+      ],
+      "keep_clear_zones": [
+        {
+          "id": "KC_F2_ELEV",
+          "label": "Vùng đợi Thang máy 1-2-3 & PCCC Tầng 2",
+          "x": 2.52,
+          "y": 0.2,
+          "w": 2.2,
+          "d": 15.4,
+          "reason": "Luồng thang máy & tiếp cận PCCC (dự kiến)",
+          "kind": "circulation"
+        },
+        {
+          "id": "KC_F2_STAIR_EXIT",
+          "label": "Chiếu tới Cầu thang bộ Tầng 1->2",
+          "x": 5.8,
+          "y": 10.2,
+          "w": 3.0,
+          "d": 2.0,
+          "reason": "Giải phóng luồng sinh viên lên từ Tầng 1",
+          "kind": "circulation"
+        },
+        {
+          "id": "KC_F2_DOOR1",
+          "label": "Vùng mở Cửa #1 (0204)",
+          "x": 9.85,
+          "y": 16.5,
+          "w": 2.0,
+          "d": 2.1,
+          "reason": "Cửa chính vào khu VIP Hội trường 204",
+          "kind": "circulation"
+        },
+        {
+          "id": "KC_F2_DOOR2",
+          "label": "Vùng mở Cửa #2 (204 EXIT)",
+          "x": 6.5,
+          "y": 16.5,
+          "w": 2.2,
+          "d": 2.1,
+          "reason": "Cửa giữa thông sang sân khấu/bục phát biểu 204",
+          "kind": "circulation"
+        },
+        {
+          "id": "KC_F2_DOOR3",
+          "label": "Vùng mở Cửa #3 (Cửa hậu 204)",
+          "x": -4.0,
+          "y": 16.5,
+          "w": 2.1,
+          "d": 2.1,
+          "reason": "Cửa hậu mở ra ngoài 90° vào hốc Tây",
+          "kind": "circulation"
+        }
+      ],
+      "dimensions": [
+        {
+          "x1": 2.6,
+          "y1": 18.4,
+          "x2": 12.6,
+          "y2": 18.4,
+          "label": "~10.00 m [E] (Sảnh trung tâm + Đông)",
+          "status": "estimated"
+        },
+        {
+          "x1": -5.4,
+          "y1": 17.1,
+          "x2": 2.6,
+          "y2": 17.1,
+          "label": "~8.00 m [E] (Hốc Tây)",
+          "status": "estimated"
+        }
+      ],
+      "scenarios": {
+        "option_a_recommended": {
+          "name": "Phương án A – Đề xuất V7 (3 Booth chuẩn 3.0×1.2m + Check-in · 0 va chạm)",
+          "description": "3 booth tiêu chuẩn 3.00×1.20m (3.60m²/booth) + Quầy Check-in hành lang Đông + Backdrop phía Bắc; giữ thoáng 3 cửa vào Hội trường 204 & chiếu tới thang bộ.",
+          "items": [
+            {
+              "id": "t2_v7_b01",
+              "type": "booth_standard",
+              "label": "Booth T2-01",
+              "boothCode": "T2-01",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Diamond",
+              "x": 3.1,
+              "y": 17.25,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#c86b42",
+              "layer": "second_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Booth chuẩn 3.0×1.2m dọc tường Tranh Chaplin (quay mặt Bắc)"
+            },
+            {
+              "id": "t2_v7_b02",
+              "type": "booth_standard",
+              "label": "Booth T2-02",
+              "boothCode": "T2-02",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Gold",
+              "x": 5.1,
+              "y": 13.0,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 0,
+              "color": "#d8a848",
+              "layer": "second_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Booth chuẩn 3.0×1.2m giữa Sảnh T2 (lùi đủ 1.4m khỏi chiếu tới cầu thang)"
+            },
+            {
+              "id": "t2_v7_b03",
+              "type": "booth_standard",
+              "label": "Booth T2-03",
+              "boothCode": "T2-03",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Gold",
+              "x": -1.15,
+              "y": 17.25,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#3f70a9",
+              "layer": "second_booths",
+              "verification": "PROPOSED_2027",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              },
+              "showLabel": true,
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "powerNeeded": true,
+              "meta": "Booth chuẩn 3.0×1.2m tại sảnh hốc Tây (cách Cửa hậu #3 > 0.65m)"
+            },
+            {
+              "id": "t2_v7_chk",
+              "type": "checkin",
+              "label": "Quầy Check-in QR Chính (Tầng 2)",
+              "x": 11.4,
+              "y": 11.4,
+              "z": 0.0,
+              "w": 1.0,
+              "d": 2.4,
+              "h": 1.0,
+              "rot": 0,
+              "color": "#2563eb",
+              "layer": "checkin",
+              "verification": "PROPOSED_2027",
+              "meta": "Quầy check-in dọc hành lang Đông (#395)"
+            },
+            {
+              "id": "t2_v7_bd",
+              "type": "backdrop",
+              "label": "Backdrop Photobooth VSCC 2027",
+              "x": 6.0,
+              "y": 1.4,
+              "z": 0.0,
+              "w": 2.6,
+              "d": 0.64,
+              "h": 2.5,
+              "rot": 0,
+              "color": "#7c3aed",
+              "layer": "branding",
+              "verification": "PROPOSED_2027",
+              "meta": "Backdrop check-in phía Bắc ô thang bộ (không cản cửa 204)"
+            }
+          ]
+        },
+        "option_b_migrated_v6": {
+          "name": "Phương án B – Quy đổi từ V6 giữ nguyên tâm",
+          "description": "Quy đổi trực tiếp booth V6 Tầng 2 sang mẫu 3.00×1.20m quanh tâm gốc (4 xung đột cần rà soát).",
+          "items": [
+            {
+              "id": "t2_b01",
+              "type": "booth_standard",
+              "label": "Booth NTT 01",
+              "boothCode": "T2-01",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 3.35,
+              "y": 17.15,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#c2410c",
+              "layer": "second_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 4,
+              "powerNeeded": true,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "equipmentNotes": "Booth NTT lớn Tường Chaplin (3.36 m² tham khảo)",
+              "meta": "Booth NTT lớn Tường Chaplin (3.36 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "t2_b02",
+              "type": "booth_standard",
+              "label": "Booth NTT 02",
+              "boothCode": "T2-02",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 0.55,
+              "y": 17.15,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#c2410c",
+              "layer": "second_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 4,
+              "powerNeeded": true,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "equipmentNotes": "Booth NTT lớn Tường Chaplin (3.36 m² tham khảo)",
+              "meta": "Booth NTT lớn Tường Chaplin (3.36 m² tham khảo)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "t2_b03",
+              "type": "booth_standard",
+              "label": "Booth NTT 03",
+              "boothCode": "T2-03",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": -2.15,
+              "y": 17.15,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 180,
+              "color": "#d97706",
+              "layer": "second_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": true,
+              "hasStandee": false,
+              "hasBackdrop": true,
+              "equipmentNotes": "Booth NTT Ngách Tây (3.08 m² - giữ lối đi >=1.5m trước P.205)",
+              "meta": "Booth NTT Ngách Tây (3.08 m² - giữ lối đi >=1.5m trước P.205)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "t2_b04",
+              "type": "booth_standard",
+              "label": "Booth NTT 04",
+              "boothCode": "T2-04",
+              "sponsorName": "Chưa phân bổ NTT",
+              "sponsorTier": "Unassigned",
+              "x": 10.2,
+              "y": 15.2,
+              "z": 0.0,
+              "w": 3.0,
+              "d": 1.2,
+              "h": 2.1,
+              "rot": 90,
+              "color": "#d97706",
+              "layer": "second_booths",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": true,
+              "hasStandee": false,
+              "hasBackdrop": false,
+              "equipmentNotes": "Booth NTT Hành lang Đông (3.08 m² - cách cửa 0204)",
+              "meta": "Booth NTT Hành lang Đông (3.08 m² - cách cửa 0204)",
+              "boothSpecVersion": "standard-2x-v1",
+              "originalSmallDims": {
+                "w": 1.5,
+                "d": 1.2,
+                "h": 2.1
+              }
+            },
+            {
+              "id": "t2_checkin",
+              "type": "checkin",
+              "label": "Quầy Check-in Tầng 2",
+              "x": 11.45,
+              "y": 10.8,
+              "z": 0.0,
+              "w": 1.0,
+              "d": 2.4,
+              "h": 1.0,
+              "rot": 0,
+              "color": "#2563eb",
+              "layer": "checkin",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 2,
+              "chairsCount": 2,
+              "powerNeeded": true,
+              "meta": "Quầy Check-in QR Hành lang Đông (2.4x1.0m)"
+            },
+            {
+              "id": "t2_backdrop",
+              "type": "backdrop",
+              "label": "Backdrop Photobooth VSCC 2027",
+              "x": 9.85,
+              "y": 6.6,
+              "z": 0.0,
+              "w": 2.6,
+              "d": 0.64,
+              "h": 2.5,
+              "rot": 0,
+              "color": "#7c3aed",
+              "layer": "branding",
+              "verification": "PROPOSED_2027",
+              "meta": "Backdrop chụp ảnh lưu niệm cuối Hành lang Đông"
+            },
+            {
+              "id": "t2_st01",
+              "type": "standee",
+              "label": "Standee Chào mừng Tầng 2",
+              "x": 5.1,
+              "y": 12.2,
+              "z": 0.0,
+              "w": 0.8,
+              "d": 0.4,
+              "h": 2.0,
+              "rot": 0,
+              "color": "#0284c7",
+              "layer": "branding",
+              "verification": "PROPOSED_2027",
+              "meta": "Standee đón khách từ thang máy & thang bộ lên Tầng 2"
+            }
+          ]
+        }
+      }
+    },
+    "aurora_204": {
+      "id": "aurora_204",
+      "name": "Hội Trường Aurora – Phòng 204 (Tầng 2)",
+      "short_name": "Aurora 204",
+      "floor": "Tầng 2 (Z = +7.70 m [E])",
+      "floor_elevation_m": 7.7,
+      "ceiling_height_m": 4.15,
+      "bounds": {
+        "minX": -4.2,
+        "maxX": 17.4,
+        "minY": 18.72,
+        "maxY": 30.12,
+        "w": 21.6,
+        "d": 11.4
+      },
+      "scale_note": "Global X=-4.2..17.4m (21.6m E-W), Y=18.72..30.12m (11.4m N-S), Z=+7.70m | Sân khấu Đông (+0.58m), 108 Khán đài Tây",
+      "north_arrow_label": "Bắc (-Y · Tường chung 3 cửa ra Sảnh T2)",
+      "south_label": "Nam (+Y · Tường gỗ tiêu âm liền 0 cửa)",
+      "floor_polygons": [
+        {
+          "id": "fa_hall",
+          "label": "Sàn phẳng Hội trường 204",
+          "points": [
+            [
+              -4.2,
+              18.72
+            ],
+            [
+              17.4,
+              18.72
+            ],
+            [
+              17.4,
+              30.12
+            ],
+            [
+              -4.2,
+              30.12
+            ]
+          ],
+          "fill": "#f1f5f9",
+          "status": "estimated"
+        }
+      ],
+      "architecture": [
+        {
+          "id": "a_stage",
+          "type": "stage",
+          "label": "Sân khấu nâng +0.58m & LED 16:9 (Đông) [V]",
+          "x": 13.8,
+          "y": 18.97,
+          "w": 3.4,
+          "d": 10.9,
+          "h": 0.58,
+          "status": "verified",
+          "evidence": "#046, #063, #162"
+        },
+        {
+          "id": "a_bleach",
+          "type": "bleacher",
+          "label": "Khán đài 6 bậc – 108 ghế xanh (Tây) [V]",
+          "x": -3.95,
+          "y": 20.15,
+          "w": 4.8,
+          "d": 9.5,
+          "h": 1.6,
+          "status": "verified",
+          "evidence": "#048, #078, #112"
+        },
+        {
+          "id": "a_pil_n1",
+          "type": "column",
+          "label": "Trụ gỗ L1 [V]",
+          "x": 8.7,
+          "y": 18.92,
+          "w": 1.2,
+          "d": 0.58,
+          "h": 4.15,
+          "status": "verified",
+          "evidence": "#162"
+        },
+        {
+          "id": "a_pil_n2",
+          "type": "column",
+          "label": "Trụ gỗ L2 [V]",
+          "x": 1.5,
+          "y": 18.92,
+          "w": 1.2,
+          "d": 0.58,
+          "h": 4.15,
+          "status": "verified",
+          "evidence": "#162"
+        },
+        {
+          "id": "a_pil_s1",
+          "type": "column",
+          "label": "Trụ gỗ R1 [V]",
+          "x": 8.7,
+          "y": 29.32,
+          "w": 1.2,
+          "d": 0.58,
+          "h": 4.15,
+          "status": "verified",
+          "evidence": "#112"
+        },
+        {
+          "id": "a_pil_s2",
+          "type": "column",
+          "label": "Trụ gỗ R2 [V]",
+          "x": 1.5,
+          "y": 29.32,
+          "w": 1.2,
+          "d": 0.58,
+          "h": 4.15,
+          "status": "verified",
+          "evidence": "#112"
+        }
+      ],
+      "keep_clear_zones": [
+        {
+          "id": "kc_a_d3",
+          "label": "Lối đệm Cửa hậu #3 (1.31m) [V]",
+          "x": -3.9,
+          "y": 18.85,
+          "w": 4.7,
+          "d": 1.25,
+          "reason": "Hành lang vào cửa hậu khán đài (#078)"
+        },
+        {
+          "id": "kc_a_d2",
+          "label": "Vùng mở Cửa #2 (204 EXIT)",
+          "x": 6.8,
+          "y": 18.85,
+          "w": 1.6,
+          "d": 0.85,
+          "reason": "Lối thoát hiểm & ra vào chính"
+        },
+        {
+          "id": "kc_a_d1",
+          "label": "Vùng mở Cửa #1 (0204)",
+          "x": 10.15,
+          "y": 18.85,
+          "w": 1.35,
+          "d": 0.85,
+          "reason": "Lối vào khu VIP"
+        }
+      ],
+      "dimensions": [
+        {
+          "x1": -4.2,
+          "y1": 30.4,
+          "x2": 17.4,
+          "y2": 30.4,
+          "label": "21.60m [E]",
+          "status": "estimated"
+        },
+        {
+          "x1": 17.7,
+          "y1": 18.72,
+          "x2": 17.7,
+          "y2": 30.12,
+          "label": "11.40m [E]",
+          "status": "estimated"
+        }
+      ],
+      "scenarios": {
+        "option_a_recommended": {
+          "name": "Layout A – Keynote & Panel (~228 chỗ)",
+          "description": "4 ghế Panel sân khấu + 4 bàn VIP (24 chỗ) + 96 ghế rời + 108 khán đài cố định + bàn AV",
+          "items": [
+            {
+              "id": "a_pc1",
+              "type": "panel_chair",
+              "label": "Ghế Panel 1 (MC)",
+              "x": 15.1,
+              "y": 21.85,
+              "z": 0.58,
+              "w": 0.75,
+              "d": 0.75,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#2563eb",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Ghế tọa đàm trên sân khấu (+0.58m)"
+            },
+            {
+              "id": "a_pc2",
+              "type": "panel_chair",
+              "label": "Ghế Panel 2 (Diễn giả)",
+              "x": 15.1,
+              "y": 23.0,
+              "z": 0.58,
+              "w": 0.75,
+              "d": 0.75,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#dc2626",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Ghế tọa đàm trên sân khấu (+0.58m)"
+            },
+            {
+              "id": "a_pc3",
+              "type": "panel_chair",
+              "label": "Ghế Panel 3 (Diễn giả)",
+              "x": 15.1,
+              "y": 24.45,
+              "z": 0.58,
+              "w": 0.75,
+              "d": 0.75,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#dc2626",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Ghế tọa đàm trên sân khấu (+0.58m)"
+            },
+            {
+              "id": "a_pc4",
+              "type": "panel_chair",
+              "label": "Ghế Panel 4 (Diễn giả)",
+              "x": 15.1,
+              "y": 25.6,
+              "z": 0.58,
+              "w": 0.75,
+              "d": 0.75,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#dc2626",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Ghế tọa đàm trên sân khấu (+0.58m)"
+            },
+            {
+              "id": "a_pt1",
+              "type": "panel_table",
+              "label": "Bàn trà Panel",
+              "x": 13.95,
+              "y": 23.75,
+              "z": 0.58,
+              "w": 1.6,
+              "d": 0.55,
+              "h": 0.48,
+              "rot": 90,
+              "color": "#a16207",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Bàn trà giữa sân khấu Panel Discussion"
+            },
+            {
+              "id": "a_vip1",
+              "type": "vip_table",
+              "label": "Bàn VIP 1 (Bắc - Hàng 1)",
+              "x": 9.85,
+              "y": 21.35,
+              "z": 0.0,
+              "w": 3.4,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 270,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "VERIFIED",
+              "tablesCount": 1,
+              "chairsCount": 6,
+              "meta": "Bàn khách mời VIP / NTT hàng đầu (6 ghế)"
+            },
+            {
+              "id": "a_vip2",
+              "type": "vip_table",
+              "label": "Bàn VIP 2 (Nam - Hàng 1)",
+              "x": 9.85,
+              "y": 26.55,
+              "z": 0.0,
+              "w": 3.4,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 270,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "VERIFIED",
+              "tablesCount": 1,
+              "chairsCount": 6,
+              "meta": "Bàn khách mời VIP / NTT hàng đầu (6 ghế)"
+            },
+            {
+              "id": "a_vip3",
+              "type": "vip_table",
+              "label": "Bàn VIP 3 (Bắc - Hàng 2)",
+              "x": 8.2,
+              "y": 21.35,
+              "z": 0.0,
+              "w": 3.4,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 270,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "VERIFIED",
+              "tablesCount": 1,
+              "chairsCount": 6,
+              "meta": "Bàn diễn giả / BGK hàng 2 (6 ghế)"
+            },
+            {
+              "id": "a_vip4",
+              "type": "vip_table",
+              "label": "Bàn VIP 4 (Nam - Hàng 2)",
+              "x": 8.2,
+              "y": 26.55,
+              "z": 0.0,
+              "w": 3.4,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 270,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "VERIFIED",
+              "tablesCount": 1,
+              "chairsCount": 6,
+              "meta": "Bàn diễn giả / BGK hàng 2 (6 ghế)"
+            },
+            {
+              "id": "a_cr1n",
+              "type": "chair_block",
+              "label": "Khối Ghế N1 (16 ghế)",
+              "x": 5.45,
+              "y": 21.55,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.82,
+              "rot": 270,
+              "color": "#2563eb",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 16,
+              "meta": "2 hàng x 8 ghế rời khán giả (Cánh Bắc)"
+            },
+            {
+              "id": "a_cr1s",
+              "type": "chair_block",
+              "label": "Khối Ghế S1 (16 ghế)",
+              "x": 5.45,
+              "y": 26.45,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.82,
+              "rot": 270,
+              "color": "#2563eb",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 16,
+              "meta": "2 hàng x 8 ghế rời khán giả (Cánh Nam)"
+            },
+            {
+              "id": "a_cr2n",
+              "type": "chair_block",
+              "label": "Khối Ghế N2 (16 ghế)",
+              "x": 3.75,
+              "y": 21.55,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.82,
+              "rot": 270,
+              "color": "#2563eb",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 16,
+              "meta": "2 hàng x 8 ghế rời khán giả (Cánh Bắc)"
+            },
+            {
+              "id": "a_cr2s",
+              "type": "chair_block",
+              "label": "Khối Ghế S2 (16 ghế)",
+              "x": 3.75,
+              "y": 26.45,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.82,
+              "rot": 270,
+              "color": "#2563eb",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 16,
+              "meta": "2 hàng x 8 ghế rời khán giả (Cánh Nam)"
+            },
+            {
+              "id": "a_cr3n",
+              "type": "chair_block",
+              "label": "Khối Ghế N3 (16 ghế)",
+              "x": 2.05,
+              "y": 21.55,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.82,
+              "rot": 270,
+              "color": "#2563eb",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 16,
+              "meta": "2 hàng x 8 ghế rời khán giả (Cánh Bắc)"
+            },
+            {
+              "id": "a_cr3s",
+              "type": "chair_block",
+              "label": "Khối Ghế S3 (16 ghế)",
+              "x": 2.05,
+              "y": 26.45,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.82,
+              "rot": 270,
+              "color": "#2563eb",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 16,
+              "meta": "2 hàng x 8 ghế rời khán giả (Cánh Nam)"
+            },
+            {
+              "id": "a_tech",
+              "type": "tech_desk",
+              "label": "Bàn Kỹ thuật AV / LED",
+              "x": 3.8,
+              "y": 19.05,
+              "z": 0.0,
+              "w": 1.8,
+              "d": 0.72,
+              "h": 0.8,
+              "rot": 0,
+              "color": "#0f766e",
+              "layer": "equipment",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": true,
+              "meta": "Điều khiển âm thanh, ánh sáng, slide LED"
+            }
+          ]
+        },
+        "option_c_empty": {
+          "name": "Layout Trống (Chỉ Sân khấu & 108 Khán đài)",
+          "description": "Chỉ giữ hiện trạng kiến trúc cố định Aurora Hall 204",
+          "items": []
+        }
+      },
+      "area_accounting": {
+        "total_indoor_m2": 238.82,
+        "fixed_obstruction_m2": 89.13,
+        "circulation_proposed_m2": 36.24,
+        "research_seating_area_m2": 113.45
+      }
+    }
+  }
+}
