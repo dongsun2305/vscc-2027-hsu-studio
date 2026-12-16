@@ -3600,6 +3600,1121 @@
             }
           ]
         },
+        "thuc_te_2025": {
+          "name": "Hội trường thực tế – 228 chỗ (ảnh 2025 + sơ đồ BTC) [E]",
+          "description": "120 chỗ dưới sàn (1 bàn Giám khảo 8 ghế, 3 hàng bàn × 2 bên × 7, 5 hàng ghế rời × 2 bên × 7, lối giữa 1.4 m) + 108 ghế khán đài. Khoảng cách ước tính [E].",
+          "items": [
+            {
+              "id": "a_rt_A",
+              "type": "vip_table",
+              "label": "Hàng A · Giám khảo (8 ghế)",
+              "x": 9.43,
+              "y": 23.875,
+              "z": 0.0,
+              "w": 4.64,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 8,
+              "tablesCount": 1,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_BT",
+              "type": "vip_table",
+              "label": "Hàng B · Trái (7 ghế)",
+              "x": 8.45,
+              "y": 21.375,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 1,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_BP",
+              "type": "vip_table",
+              "label": "Hàng B · Phải (7 ghế)",
+              "x": 8.45,
+              "y": 26.375,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 1,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_CT",
+              "type": "vip_table",
+              "label": "Hàng C · Trái (7 ghế)",
+              "x": 6.95,
+              "y": 21.375,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 1,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_CP",
+              "type": "vip_table",
+              "label": "Hàng C · Phải (7 ghế)",
+              "x": 6.95,
+              "y": 26.375,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 1,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_DT",
+              "type": "vip_table",
+              "label": "Hàng D · Trái (7 ghế)",
+              "x": 5.45,
+              "y": 21.375,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 1,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_DP",
+              "type": "vip_table",
+              "label": "Hàng D · Phải (7 ghế)",
+              "x": 5.45,
+              "y": 26.375,
+              "z": 0.0,
+              "w": 3.6,
+              "d": 1.1,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#78350f",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 1,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_ET",
+              "type": "chair_block",
+              "label": "Hàng E · Trái (7 ghế)",
+              "x": 4.075,
+              "y": 21.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_EP",
+              "type": "chair_block",
+              "label": "Hàng E · Phải (7 ghế)",
+              "x": 4.075,
+              "y": 26.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_FT",
+              "type": "chair_block",
+              "label": "Hàng F · Trái (7 ghế)",
+              "x": 3.175,
+              "y": 21.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_FP",
+              "type": "chair_block",
+              "label": "Hàng F · Phải (7 ghế)",
+              "x": 3.175,
+              "y": 26.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_GT",
+              "type": "chair_block",
+              "label": "Hàng G · Trái (7 ghế)",
+              "x": 2.275,
+              "y": 21.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_GP",
+              "type": "chair_block",
+              "label": "Hàng G · Phải (7 ghế)",
+              "x": 2.275,
+              "y": 26.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_HT",
+              "type": "chair_block",
+              "label": "Hàng H · Trái (7 ghế)",
+              "x": 1.375,
+              "y": 21.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_HP",
+              "type": "chair_block",
+              "label": "Hàng H · Phải (7 ghế)",
+              "x": 1.375,
+              "y": 26.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_IT",
+              "type": "chair_block",
+              "label": "Hàng I · Trái (7 ghế)",
+              "x": 0.475,
+              "y": 21.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_rt_IP",
+              "type": "chair_block",
+              "label": "Hàng I · Phải (7 ghế)",
+              "x": 0.475,
+              "y": 26.65,
+              "z": 0.0,
+              "w": 3.5,
+              "d": 0.55,
+              "h": 0.82,
+              "rot": 90,
+              "color": "#3f70a9",
+              "layer": "movable_furniture",
+              "verification": "ESTIMATED",
+              "chairsCount": 7,
+              "tablesCount": 0,
+              "meta": "[E] theo ảnh #048 #112 #162 + sơ đồ chỗ ngồi BTC 2025"
+            },
+            {
+              "id": "a_pc1",
+              "type": "panel_chair",
+              "label": "Ghế Panel 1 (MC)",
+              "x": 15.1,
+              "y": 21.85,
+              "z": 0.58,
+              "w": 0.75,
+              "d": 0.75,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#2563eb",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Ghế tọa đàm trên sân khấu (+0.58m)"
+            },
+            {
+              "id": "a_pc2",
+              "type": "panel_chair",
+              "label": "Ghế Panel 2 (Diễn giả)",
+              "x": 15.1,
+              "y": 23.0,
+              "z": 0.58,
+              "w": 0.75,
+              "d": 0.75,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#dc2626",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Ghế tọa đàm trên sân khấu (+0.58m)"
+            },
+            {
+              "id": "a_pc3",
+              "type": "panel_chair",
+              "label": "Ghế Panel 3 (Diễn giả)",
+              "x": 15.1,
+              "y": 24.45,
+              "z": 0.58,
+              "w": 0.75,
+              "d": 0.75,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#dc2626",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Ghế tọa đàm trên sân khấu (+0.58m)"
+            },
+            {
+              "id": "a_pc4",
+              "type": "panel_chair",
+              "label": "Ghế Panel 4 (Diễn giả)",
+              "x": 15.1,
+              "y": 25.6,
+              "z": 0.58,
+              "w": 0.75,
+              "d": 0.75,
+              "h": 0.9,
+              "rot": 90,
+              "color": "#dc2626",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Ghế tọa đàm trên sân khấu (+0.58m)"
+            },
+            {
+              "id": "a_pt1",
+              "type": "panel_table",
+              "label": "Bàn trà Panel",
+              "x": 13.95,
+              "y": 23.75,
+              "z": 0.58,
+              "w": 1.6,
+              "d": 0.55,
+              "h": 0.48,
+              "rot": 90,
+              "color": "#a16207",
+              "layer": "stage",
+              "verification": "PROPOSED_2027",
+              "meta": "Bàn trà giữa sân khấu Panel Discussion"
+            },
+            {
+              "id": "a_tech",
+              "type": "tech_desk",
+              "label": "Bàn Kỹ thuật AV / LED (Khu Technic)",
+              "x": 14.65,
+              "y": 28.88,
+              "z": 0.0,
+              "w": 1.8,
+              "d": 0.72,
+              "h": 0.8,
+              "rot": 180,
+              "color": "#0f766e",
+              "layer": "equipment",
+              "verification": "PROPOSED_2027",
+              "tablesCount": 1,
+              "chairsCount": 2,
+              "powerNeeded": true,
+              "meta": "Khu chạy Kỹ thuật (Technic) cánh phải sân khấu — điều khiển âm thanh, ánh sáng, LED (#048/#162/#164)"
+            },
+            {
+              "id": "a_storage_rack",
+              "type": "display_shelf",
+              "label": "Kệ chứa đồ & Đạo cụ BTC (Cánh trái)",
+              "x": 16.05,
+              "y": 19.45,
+              "z": 0.0,
+              "w": 1.2,
+              "d": 0.45,
+              "h": 1.8,
+              "rot": 90,
+              "color": "#b45309",
+              "layer": "equipment",
+              "verification": "PROPOSED_2027",
+              "meta": "Khu chứa đồ, quà tặng & đạo cụ phía sau rèm cánh trái (gần Cửa #1 0204)"
+            }
+          ],
+          "seating": {
+            "assign": {
+              "a_rt_A#0": {
+                "g": "judge"
+              },
+              "a_rt_A#1": {
+                "g": "judge"
+              },
+              "a_rt_A#2": {
+                "g": "judge"
+              },
+              "a_rt_A#3": {
+                "g": "judge"
+              },
+              "a_rt_A#4": {
+                "g": "judge"
+              },
+              "a_rt_A#5": {
+                "g": "judge"
+              },
+              "a_rt_A#6": {
+                "g": "judge"
+              },
+              "a_rt_A#7": {
+                "g": "judge"
+              },
+              "a_rt_BT#0": {
+                "g": "sponsor"
+              },
+              "a_rt_BT#1": {
+                "g": "sponsor"
+              },
+              "a_rt_BT#2": {
+                "g": "sponsor"
+              },
+              "a_rt_BT#3": {
+                "g": "sponsor"
+              },
+              "a_rt_BT#4": {
+                "g": "sponsor"
+              },
+              "a_rt_BT#5": {
+                "g": "sponsor"
+              },
+              "a_rt_BT#6": {
+                "g": "sponsor"
+              },
+              "a_rt_BP#0": {
+                "g": "sponsor"
+              },
+              "a_rt_BP#1": {
+                "g": "sponsor"
+              },
+              "a_rt_BP#2": {
+                "g": "sponsor"
+              },
+              "a_rt_BP#3": {
+                "g": "sponsor"
+              },
+              "a_rt_BP#4": {
+                "g": "sponsor"
+              },
+              "a_rt_BP#5": {
+                "g": "sponsor"
+              },
+              "a_rt_BP#6": {
+                "g": "sponsor"
+              },
+              "a_rt_CT#0": {
+                "g": "guest"
+              },
+              "a_rt_CT#1": {
+                "g": "guest"
+              },
+              "a_rt_CT#2": {
+                "g": "guest"
+              },
+              "a_rt_CT#3": {
+                "g": "guest"
+              },
+              "a_rt_CT#4": {
+                "g": "guest"
+              },
+              "a_rt_CT#5": {
+                "g": "guest"
+              },
+              "a_rt_CT#6": {
+                "g": "guest"
+              },
+              "a_rt_CP#0": {
+                "g": "guest"
+              },
+              "a_rt_CP#1": {
+                "g": "guest"
+              },
+              "a_rt_CP#2": {
+                "g": "guest"
+              },
+              "a_rt_CP#3": {
+                "g": "guest"
+              },
+              "a_rt_CP#4": {
+                "g": "guest"
+              },
+              "a_rt_CP#5": {
+                "g": "guest"
+              },
+              "a_rt_CP#6": {
+                "g": "guest"
+              },
+              "a_rt_DT#0": {
+                "g": "family"
+              },
+              "a_rt_DT#1": {
+                "g": "family"
+              },
+              "a_rt_DT#2": {
+                "g": "family"
+              },
+              "a_rt_DT#3": {
+                "g": "family"
+              },
+              "a_rt_DT#4": {
+                "g": "family"
+              },
+              "a_rt_DT#5": {
+                "g": "family"
+              },
+              "a_rt_DT#6": {
+                "g": "family"
+              },
+              "a_rt_DP#0": {
+                "g": "family"
+              },
+              "a_rt_DP#1": {
+                "g": "family"
+              },
+              "a_rt_DP#2": {
+                "g": "family"
+              },
+              "a_rt_DP#3": {
+                "g": "family"
+              },
+              "a_rt_DP#4": {
+                "g": "family"
+              },
+              "a_rt_DP#5": {
+                "g": "family"
+              },
+              "a_rt_DP#6": {
+                "g": "family"
+              },
+              "a_rt_ET#0": {
+                "g": "btc"
+              },
+              "a_rt_ET#1": {
+                "g": "btc"
+              },
+              "a_rt_ET#2": {
+                "g": "btc"
+              },
+              "a_rt_ET#3": {
+                "g": "btc"
+              },
+              "a_rt_ET#4": {
+                "g": "btc"
+              },
+              "a_rt_ET#5": {
+                "g": "btc"
+              },
+              "a_rt_ET#6": {
+                "g": "btc"
+              },
+              "a_rt_EP#0": {
+                "g": "btc"
+              },
+              "a_rt_EP#1": {
+                "g": "btc"
+              },
+              "a_rt_EP#2": {
+                "g": "btc"
+              },
+              "a_rt_EP#3": {
+                "g": "btc"
+              },
+              "a_rt_EP#4": {
+                "g": "btc"
+              },
+              "a_rt_EP#5": {
+                "g": "btc"
+              },
+              "a_rt_EP#6": {
+                "g": "btc"
+              },
+              "a_rt_FT#0": {
+                "g": "team"
+              },
+              "a_rt_FT#1": {
+                "g": "team"
+              },
+              "a_rt_FT#2": {
+                "g": "team"
+              },
+              "a_rt_FT#3": {
+                "g": "team"
+              },
+              "a_rt_FT#4": {
+                "g": "team"
+              },
+              "a_rt_FT#5": {
+                "g": "team"
+              },
+              "a_rt_FT#6": {
+                "g": "team"
+              },
+              "a_rt_FP#0": {
+                "g": "team"
+              },
+              "a_rt_FP#1": {
+                "g": "team"
+              },
+              "a_rt_FP#2": {
+                "g": "team"
+              },
+              "a_rt_FP#3": {
+                "g": "team"
+              },
+              "a_rt_FP#4": {
+                "g": "team"
+              },
+              "a_rt_FP#5": {
+                "g": "team"
+              },
+              "a_rt_FP#6": {
+                "g": "team"
+              },
+              "a_rt_GT#0": {
+                "g": "team"
+              },
+              "a_rt_GT#1": {
+                "g": "team"
+              },
+              "a_rt_GT#2": {
+                "g": "team"
+              },
+              "a_rt_GT#3": {
+                "g": "team"
+              },
+              "a_rt_GT#4": {
+                "g": "team"
+              },
+              "a_rt_GT#5": {
+                "g": "team"
+              },
+              "a_rt_GT#6": {
+                "g": "team"
+              },
+              "a_rt_GP#0": {
+                "g": "team"
+              },
+              "a_rt_GP#1": {
+                "g": "team"
+              },
+              "a_rt_GP#2": {
+                "g": "team"
+              },
+              "a_rt_GP#3": {
+                "g": "team"
+              },
+              "a_rt_GP#4": {
+                "g": "team"
+              },
+              "a_rt_GP#5": {
+                "g": "team"
+              },
+              "a_rt_GP#6": {
+                "g": "team"
+              },
+              "a_rt_HT#0": {
+                "g": "team"
+              },
+              "a_rt_HT#1": {
+                "g": "team"
+              },
+              "a_rt_HT#2": {
+                "g": "team"
+              },
+              "a_rt_HT#3": {
+                "g": "team"
+              },
+              "a_rt_HT#4": {
+                "g": "team"
+              },
+              "a_rt_HT#5": {
+                "g": "team"
+              },
+              "a_rt_HT#6": {
+                "g": "team"
+              },
+              "a_rt_HP#0": {
+                "g": "team"
+              },
+              "a_rt_HP#1": {
+                "g": "team"
+              },
+              "a_rt_HP#2": {
+                "g": "team"
+              },
+              "a_rt_HP#3": {
+                "g": "team"
+              },
+              "a_rt_HP#4": {
+                "g": "team"
+              },
+              "a_rt_HP#5": {
+                "g": "team"
+              },
+              "a_rt_HP#6": {
+                "g": "team"
+              },
+              "a_rt_IT#0": {
+                "g": "team"
+              },
+              "a_rt_IT#1": {
+                "g": "team"
+              },
+              "a_rt_IT#2": {
+                "g": "team"
+              },
+              "a_rt_IT#3": {
+                "g": "team"
+              },
+              "a_rt_IT#4": {
+                "g": "team"
+              },
+              "a_rt_IT#5": {
+                "g": "team"
+              },
+              "a_rt_IT#6": {
+                "g": "team"
+              },
+              "a_rt_IP#0": {
+                "g": "team"
+              },
+              "a_rt_IP#1": {
+                "g": "team"
+              },
+              "a_rt_IP#2": {
+                "g": "team"
+              },
+              "a_rt_IP#3": {
+                "g": "team"
+              },
+              "a_rt_IP#4": {
+                "g": "team"
+              },
+              "a_rt_IP#5": {
+                "g": "team"
+              },
+              "a_rt_IP#6": {
+                "g": "team"
+              },
+              "a_bleach#1-1": {
+                "g": "public"
+              },
+              "a_bleach#1-2": {
+                "g": "public"
+              },
+              "a_bleach#1-3": {
+                "g": "public"
+              },
+              "a_bleach#1-4": {
+                "g": "public"
+              },
+              "a_bleach#1-5": {
+                "g": "public"
+              },
+              "a_bleach#1-6": {
+                "g": "public"
+              },
+              "a_bleach#1-7": {
+                "g": "public"
+              },
+              "a_bleach#1-8": {
+                "g": "public"
+              },
+              "a_bleach#1-9": {
+                "g": "public"
+              },
+              "a_bleach#1-10": {
+                "g": "public"
+              },
+              "a_bleach#1-11": {
+                "g": "public"
+              },
+              "a_bleach#1-12": {
+                "g": "public"
+              },
+              "a_bleach#1-13": {
+                "g": "public"
+              },
+              "a_bleach#1-14": {
+                "g": "public"
+              },
+              "a_bleach#1-15": {
+                "g": "public"
+              },
+              "a_bleach#1-16": {
+                "g": "public"
+              },
+              "a_bleach#1-17": {
+                "g": "public"
+              },
+              "a_bleach#1-18": {
+                "g": "public"
+              },
+              "a_bleach#2-1": {
+                "g": "public"
+              },
+              "a_bleach#2-2": {
+                "g": "public"
+              },
+              "a_bleach#2-3": {
+                "g": "public"
+              },
+              "a_bleach#2-4": {
+                "g": "public"
+              },
+              "a_bleach#2-5": {
+                "g": "public"
+              },
+              "a_bleach#2-6": {
+                "g": "public"
+              },
+              "a_bleach#2-7": {
+                "g": "public"
+              },
+              "a_bleach#2-8": {
+                "g": "public"
+              },
+              "a_bleach#2-9": {
+                "g": "public"
+              },
+              "a_bleach#2-10": {
+                "g": "public"
+              },
+              "a_bleach#2-11": {
+                "g": "public"
+              },
+              "a_bleach#2-12": {
+                "g": "public"
+              },
+              "a_bleach#2-13": {
+                "g": "public"
+              },
+              "a_bleach#2-14": {
+                "g": "public"
+              },
+              "a_bleach#2-15": {
+                "g": "public"
+              },
+              "a_bleach#2-16": {
+                "g": "public"
+              },
+              "a_bleach#2-17": {
+                "g": "public"
+              },
+              "a_bleach#2-18": {
+                "g": "public"
+              },
+              "a_bleach#3-1": {
+                "g": "public"
+              },
+              "a_bleach#3-2": {
+                "g": "public"
+              },
+              "a_bleach#3-3": {
+                "g": "public"
+              },
+              "a_bleach#3-4": {
+                "g": "public"
+              },
+              "a_bleach#3-5": {
+                "g": "public"
+              },
+              "a_bleach#3-6": {
+                "g": "public"
+              },
+              "a_bleach#3-7": {
+                "g": "public"
+              },
+              "a_bleach#3-8": {
+                "g": "public"
+              },
+              "a_bleach#3-9": {
+                "g": "public"
+              },
+              "a_bleach#3-10": {
+                "g": "public"
+              },
+              "a_bleach#3-11": {
+                "g": "public"
+              },
+              "a_bleach#3-12": {
+                "g": "public"
+              },
+              "a_bleach#3-13": {
+                "g": "public"
+              },
+              "a_bleach#3-14": {
+                "g": "public"
+              },
+              "a_bleach#3-15": {
+                "g": "public"
+              },
+              "a_bleach#3-16": {
+                "g": "public"
+              },
+              "a_bleach#3-17": {
+                "g": "public"
+              },
+              "a_bleach#3-18": {
+                "g": "public"
+              },
+              "a_bleach#4-1": {
+                "g": "public"
+              },
+              "a_bleach#4-2": {
+                "g": "public"
+              },
+              "a_bleach#4-3": {
+                "g": "public"
+              },
+              "a_bleach#4-4": {
+                "g": "public"
+              },
+              "a_bleach#4-5": {
+                "g": "public"
+              },
+              "a_bleach#4-6": {
+                "g": "public"
+              },
+              "a_bleach#4-7": {
+                "g": "public"
+              },
+              "a_bleach#4-8": {
+                "g": "public"
+              },
+              "a_bleach#4-9": {
+                "g": "public"
+              },
+              "a_bleach#4-10": {
+                "g": "public"
+              },
+              "a_bleach#4-11": {
+                "g": "public"
+              },
+              "a_bleach#4-12": {
+                "g": "public"
+              },
+              "a_bleach#4-13": {
+                "g": "public"
+              },
+              "a_bleach#4-14": {
+                "g": "public"
+              },
+              "a_bleach#4-15": {
+                "g": "public"
+              },
+              "a_bleach#4-16": {
+                "g": "public"
+              },
+              "a_bleach#4-17": {
+                "g": "public"
+              },
+              "a_bleach#4-18": {
+                "g": "public"
+              },
+              "a_bleach#5-1": {
+                "g": "public"
+              },
+              "a_bleach#5-2": {
+                "g": "public"
+              },
+              "a_bleach#5-3": {
+                "g": "public"
+              },
+              "a_bleach#5-4": {
+                "g": "public"
+              },
+              "a_bleach#5-5": {
+                "g": "public"
+              },
+              "a_bleach#5-6": {
+                "g": "public"
+              },
+              "a_bleach#5-7": {
+                "g": "public"
+              },
+              "a_bleach#5-8": {
+                "g": "public"
+              },
+              "a_bleach#5-9": {
+                "g": "public"
+              },
+              "a_bleach#5-10": {
+                "g": "public"
+              },
+              "a_bleach#5-11": {
+                "g": "public"
+              },
+              "a_bleach#5-12": {
+                "g": "public"
+              },
+              "a_bleach#5-13": {
+                "g": "public"
+              },
+              "a_bleach#5-14": {
+                "g": "public"
+              },
+              "a_bleach#5-15": {
+                "g": "public"
+              },
+              "a_bleach#5-16": {
+                "g": "public"
+              },
+              "a_bleach#5-17": {
+                "g": "public"
+              },
+              "a_bleach#5-18": {
+                "g": "public"
+              },
+              "a_bleach#6-1": {
+                "g": "public"
+              },
+              "a_bleach#6-2": {
+                "g": "public"
+              },
+              "a_bleach#6-3": {
+                "g": "public"
+              },
+              "a_bleach#6-4": {
+                "g": "public"
+              },
+              "a_bleach#6-5": {
+                "g": "public"
+              },
+              "a_bleach#6-6": {
+                "g": "public"
+              },
+              "a_bleach#6-7": {
+                "g": "public"
+              },
+              "a_bleach#6-8": {
+                "g": "public"
+              },
+              "a_bleach#6-9": {
+                "g": "public"
+              },
+              "a_bleach#6-10": {
+                "g": "public"
+              },
+              "a_bleach#6-11": {
+                "g": "public"
+              },
+              "a_bleach#6-12": {
+                "g": "public"
+              },
+              "a_bleach#6-13": {
+                "g": "public"
+              },
+              "a_bleach#6-14": {
+                "g": "public"
+              },
+              "a_bleach#6-15": {
+                "g": "public"
+              },
+              "a_bleach#6-16": {
+                "g": "public"
+              },
+              "a_bleach#6-17": {
+                "g": "public"
+              },
+              "a_bleach#6-18": {
+                "g": "public"
+              }
+            }
+          }
+        },
         "option_a_recommended": {
           "name": "Layout A – Keynote & Panel (~228 chỗ)",
           "description": "4 ghế Panel sân khấu + 4 bàn VIP (24 chỗ) + 96 ghế rời + 108 khán đài cố định + bàn AV",
