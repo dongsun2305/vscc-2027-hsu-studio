@@ -1,6 +1,6 @@
 {
  "schema": "vscc-shared-layout-v1",
- "publishedAt": "2026-12-16T18:40:18.116Z",
+ "publishedAt": "2026-12-16T18:41:13.824Z",
  "itemsByZone": {
   "sanh_g": [
    {
@@ -609,42 +609,6 @@
     "labelColor": "#0f172a",
     "labelOrientation": "horizontal",
     "equipmentNotes": "Booth chuẩn 3.0×1.2m áp tường hành lang Đông (quay mặt Tây, không chắn giữa sảnh)",
-    "locked": false
-   },
-   {
-    "id": "booth_standard_pst_mxqh6ct8_0",
-    "type": "booth_standard",
-    "label": "BOOTH SUNTORY PEPSICO",
-    "boothCode": "SUNTORY PEPSICO",
-    "sponsorName": "Chưa phân bổ NTT",
-    "sponsorTier": "Diamond",
-    "x": 3.25,
-    "y": 12.7,
-    "z": 0,
-    "w": 3,
-    "d": 1.2,
-    "h": 2.1,
-    "rot": 180,
-    "color": "#3f70a9",
-    "layer": "second_booths",
-    "verification": "PROPOSED_2027",
-    "boothSpecVersion": "standard-2x-v1",
-    "originalSmallDims": {
-     "w": 1.5,
-     "d": 1.2,
-     "h": 2.1
-    },
-    "showLabel": true,
-    "tablesCount": 1,
-    "chairsCount": 2,
-    "hasStandee": false,
-    "hasBackdrop": true,
-    "powerNeeded": true,
-    "meta": "Booth chuẩn 3.0×1.2m dọc tường Tranh Chaplin (quay mặt Bắc)",
-    "labelFontSize": 11,
-    "labelColor": "#0f172a",
-    "labelOrientation": "horizontal",
-    "equipmentNotes": "Booth chuẩn 3.0×1.2m dọc tường Tranh Chaplin (quay mặt Bắc)",
     "locked": false
    }
   ],
