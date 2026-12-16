@@ -84,13 +84,15 @@
       "floor": "G",
       "bounds": {
         "x1": -5.4,
-        "y1": 15.6,
-        "x2": -0.4,
+        "y1": 11.0,
+        "x2": 0.0,
         "y2": 19.75
       },
-      "area_m2": 20.75,
+      "front_bay_area_m2": 22.41,
+      "nw_extended_area_m2": 24.84,
+      "area_m2": 47.25,
       "included_in_floor_g_total": true,
-      "note": "Trái khi từ đường bước vào / Phải ảnh 7029; 4 ô ốp xám dưới kính + 2 máy lạnh trên; không cộng trùng diện tích."
+      "note": "Trái khi từ đường bước vào / Phải ảnh 7029: Góc C (4 ô kính xám, 22.41m²) thông thẳng sang Hốc Tây-Bắc dọc mặt Tây lõi thang máy (đá vân xám + 2 công tắc ảnh 7028, ô kính 5-8, +24.84m² [E]); không cộng trùng diện tích."
     },
     "service_counter_unified": {
       "id": "G_SERVICE_COUNTER",
@@ -111,11 +113,13 @@
     },
     "floor_area_accounting": {
       "sanh_g": {
-        "total_indoor_m2": 347.69,
+        "total_indoor_m2": 372.53,
         "fixed_obstruction_m2": 21.01,
         "circulation_proposed_m2": 118.34,
-        "research_booth_area_m2": 208.34,
-        "corner_c_subset_m2": 20.75,
+        "research_booth_area_m2": 233.18,
+        "corner_c_subset_m2": 47.25,
+        "corner_c_front_m2": 22.41,
+        "corner_c_nw_ext_m2": 24.84,
         "sidewalk_excluded": true,
         "atrium_void_note": "Tầng G là sàn thực (lỗ thông tầng nằm trên trần Tầng 1 ở Z=+4.00m)."
       },
@@ -411,12 +415,12 @@
     ],
     "v6_vs_v7_dimensions": [
       {
-        "metric": "Bề ngang mặt tiền sảnh G (3 nhịp kính + 2 trụ, N-S)",
+        "metric": "Bề ngang mặt tiền kính sảnh G (Góc C + Hốc Tây-Bắc + Cửa + Kính Nam)",
         "v6": "5.80 m (chỉ 1 nhịp hẹp!)",
-        "v7": "14.52 m (Y=15.60..30.12)",
+        "v7": "19.00 m (Y=11.00..30.00: 8 ô kính Bắc + Cửa + 4 ô kính Nam)",
         "status": "ESTIMATED",
-        "source": "7028, 7029, tỷ lệ 3 nhịp kính khớp lưới cột dưới HT 204",
-        "error_note": "±0.6 m; cần đo laser thực địa"
+        "source": "7028, 7029, 7029_C, #196, #198, #204 (góc 90° lõi thang máy mở thông Tây-Bắc)",
+        "error_note": "Ô kính 1-5 xác minh qua ảnh; ô 6-8 ước tính thẳng Phòng 205, cần đo laser"
       },
       {
         "metric": "Vị trí trục mặt tiền kính đường Nguyễn Văn Tráng",
@@ -451,12 +455,12 @@
         "error_note": "±0.6 m"
       },
       {
-        "metric": "Khu vực Góc C (trái khi từ ngoài vào / phải ảnh 7029)",
-        "v6": "0 m² (bị tường giả g_west_marb_n chặn kín!)",
-        "v7": "4.15 m (N-S) × 5.00 m (W-E) = 20.75 m² (nằm TRONG tổng sảnh G)",
-        "status": "VERIFIED_LOC / ESTIMATED_DIM",
-        "source": "7029, 7029_C, HSU_Sanh_G_v3.pdf",
-        "error_note": "Sàn mở hoàn toàn, xếp thử được booth; không cộng 2 lần"
+        "metric": "Khu vực Góc C + Hốc Tây-Bắc mở rộng (trái cửa / phải ảnh 7029)",
+        "v6": "0 m² (bị tường giả chặn kín!)",
+        "v7": "47.25 m² (Góc C 22.41 m² [V] + Hốc Tây-Bắc 24.84 m² [E], X=-5.40..0.00, Y=11.00..19.75)",
+        "status": "VERIFIED_OPEN / ESTIMATED_DEPTH",
+        "source": "7028 (vách đá vân xám quay mặt Tây tại X=0), 7029_C (ô kính 5 tiếp tục sau góc lõi), #196/#198/#204",
+        "error_note": "Sàn mở liền mạch, không cộng 2 lần; chiều sâu Bắc quá Y=11.00m cần đo laser"
       },
       {
         "metric": "Màn hình LED D (phải khi vào / mép trái ảnh 7029)",
@@ -549,15 +553,17 @@
         "w": 21.8,
         "d": 32.0
       },
-      "scale_note": "Mặt tiền 3 nhịp kính rộng ~14.52m [E] (Góc C + Cửa trượt + Kính Nam), sâu ~7.6m tới Cột chính & ~8.7m tới chân thang. Đã loại vỉa hè khỏi sàn trong nhà.",
-      "north_arrow_label": "Bắc (-Y): Lễ tân P.001 / Thang máy",
+      "scale_note": "Mặt tiền kính kéo dài ~19.00m [E] (8 ô kính Góc C + Hốc Tây-Bắc + Cửa trượt + 4 ô kính Nam), sâu ~7.6m tới Cột chính & ~8.7m tới chân thang. Đã loại vỉa hè khỏi sàn trong nhà.",
+      "north_arrow_label": "Bắc (-Y): Lễ tân P.001 / Thang máy / Hốc Tây-Bắc",
       "south_label": "Nam (+Y): LED D / Vách cam / Hoa Sen / Cầu thang lớn",
       "area_accounting": {
-        "total_indoor_m2": 347.69,
+        "total_indoor_m2": 372.53,
         "fixed_obstruction_m2": 21.01,
         "circulation_proposed_m2": 118.34,
-        "research_booth_area_m2": 208.34,
-        "corner_c_subset_m2": 20.75,
+        "research_booth_area_m2": 233.18,
+        "corner_c_subset_m2": 47.25,
+        "corner_c_front_m2": 22.41,
+        "corner_c_nw_ext_m2": 24.84,
         "sidewalk_excluded": true,
         "atrium_void_note": "Tầng G là sàn thực (lỗ thông tầng nằm trên trần Tầng 1 ở Z=+4.00m)."
       },
@@ -611,6 +617,30 @@
           "status": "estimated"
         },
         {
+          "id": "fl_g_nw_alcove",
+          "label": "Hốc Tây-Bắc mở rộng (ô kính 5-8, mặt Tây lõi thang máy)",
+          "points": [
+            [
+              -5.4,
+              11.0
+            ],
+            [
+              0.0,
+              11.0
+            ],
+            [
+              0.0,
+              15.6
+            ],
+            [
+              -5.4,
+              15.6
+            ]
+          ],
+          "fill": "#f5efe6",
+          "status": "estimated"
+        },
+        {
           "id": "fl_g_corner_c",
           "label": "Góc C (thuộc Sảnh trước, không cộng 2 lần)",
           "points": [
@@ -619,11 +649,11 @@
               15.6
             ],
             [
-              -0.4,
+              0.0,
               15.6
             ],
             [
-              -0.4,
+              0.0,
               19.75
             ],
             [
@@ -880,10 +910,18 @@
       "dimensions": [
         {
           "x1": -5.4,
-          "y1": 15.6,
+          "y1": 11.0,
           "x2": -5.4,
           "y2": 30.0,
-          "label": "~14.40 m [E] (3 nhịp kính)",
+          "label": "~19.00 m [E] (8 ô Bắc + Cửa + 4 ô Nam)",
+          "status": "estimated"
+        },
+        {
+          "x1": -5.4,
+          "y1": 11.0,
+          "x2": 0.0,
+          "y2": 11.0,
+          "label": "~5.40 m [E] (Hốc Tây-Bắc)",
           "status": "estimated"
         },
         {
@@ -921,8 +959,8 @@
       ],
       "scenarios": {
         "option_a_recommended": {
-          "name": "Phương án A – Đề xuất V7 (10 Booth chuẩn 3.0×1.2m · 0 va chạm)",
-          "description": "Phân bổ 10 booth tiêu chuẩn (3.00×1.20m = 3.60m²/booth) tại Góc C, Sảnh thông tầng và Sảnh thang máy; giữ thông cửa chính, lối trái, chân thang và vùng tầm nhìn LED D.",
+          "name": "Phương án A – Gợi ý mẫu V7 (10 Booth chuẩn 3.0×1.2m · 0 va chạm)",
+          "description": "Gợi ý phân bổ 10 booth tiêu chuẩn (3.00×1.20m = 3.60m²/booth) tận dụng Hốc Tây-Bắc, Góc C, Sảnh thông tầng và Sảnh thang máy; có thể đổi sang Sảnh trống để tự xếp từ đầu.",
           "items": [
             {
               "id": "g_v7_b01",
@@ -931,8 +969,8 @@
               "boothCode": "G01",
               "sponsorName": "Chưa phân bổ NTT",
               "sponsorTier": "Unassigned",
-              "x": -4.95,
-              "y": 15.85,
+              "x": -4.35,
+              "y": 11.35,
               "z": 0.0,
               "w": 3.0,
               "d": 1.2,
@@ -953,7 +991,7 @@
               "hasStandee": false,
               "hasBackdrop": true,
               "powerNeeded": true,
-              "meta": "Vị trí Góc C (sát vách đá Bắc, quay mặt Nam ra sảnh trước)"
+              "meta": "Hốc Tây-Bắc mở rộng (cạnh vách đá vân xám mặt Tây lõi thang máy, quay mặt Nam)"
             },
             {
               "id": "g_v7_b02",
@@ -962,13 +1000,13 @@
               "boothCode": "G02",
               "sponsorName": "Chưa phân bổ NTT",
               "sponsorTier": "Unassigned",
-              "x": -1.15,
-              "y": 15.85,
+              "x": -6.05,
+              "y": 16.95,
               "z": 0.0,
               "w": 3.0,
               "d": 1.2,
               "h": 2.1,
-              "rot": 0,
+              "rot": 270,
               "color": "#ee8e3d",
               "layer": "ground_booths",
               "verification": "PROPOSED_2027",
@@ -984,7 +1022,7 @@
               "hasStandee": false,
               "hasBackdrop": true,
               "powerNeeded": true,
-              "meta": "Khu vực Góc C mở rộng trước Bảng chỉ dẫn (lùi 0.25m)"
+              "meta": "Góc C sát 4 ô kính xám (quay mặt Đông vào sảnh chính, không cản cửa)"
             },
             {
               "id": "g_v7_b03",
@@ -1253,20 +1291,25 @@
             {
               "id": "g_v7_btc",
               "type": "btc_desk",
-              "label": "Bàn Hỗ trợ BTC (Sảnh G)",
-              "x": -4.6,
-              "y": 18.45,
+              "label": "Bàn Hỗ trợ BTC (Hốc Tây-Bắc)",
+              "x": -1.4,
+              "y": 13.82,
               "z": 0.0,
               "w": 1.6,
               "d": 0.75,
               "h": 0.78,
-              "rot": 0,
+              "rot": 90,
               "color": "#d97706",
               "layer": "checkin",
               "verification": "PROPOSED_2027",
-              "meta": "Bàn trực điều phối BTC gần Góc C"
+              "meta": "Bàn trực điều phối BTC sát vách đá vân xám (đúng vị trí quầy xanh ảnh 7028)"
             }
           ]
+        },
+        "option_empty_base": {
+          "name": "Sảnh trống – Kiến trúc nền HSU (0 booth · Tự xếp từ đầu)",
+          "description": "Xóa sạch toàn bộ booth gợi ý, chỉ giữ kiến trúc nền HSU để BTC tự kéo thả & sắp xếp từ đầu.",
+          "items": []
         },
         "option_b_migrated_v6": {
           "name": "Phương án B – Quy đổi từ V6 giữ nguyên tâm (để rà soát xung đột)",
@@ -1957,8 +2000,8 @@
       ],
       "scenarios": {
         "option_a_recommended": {
-          "name": "Phương án A – Đề xuất V7 (3 Booth chuẩn 3.0×1.2m + Check-in · 0 va chạm)",
-          "description": "3 booth tiêu chuẩn 3.00×1.20m (3.60m²/booth) + Quầy Check-in hành lang Đông + Backdrop phía Bắc; giữ thoáng 3 cửa vào Hội trường 204 & chiếu tới thang bộ.",
+          "name": "Phương án A – Gợi ý mẫu V7 (3 Booth chuẩn 3.0×1.2m áp tường · 0 va chạm)",
+          "description": "3 booth tiêu chuẩn 3.00×1.20m áp gọn các mảng tường (Tranh Chaplin, hành lang Đông, hốc Tây) + Quầy Check-in + Backdrop; giữ thoáng toàn bộ lòng sảnh giữa & 3 cửa 204.",
           "items": [
             {
               "id": "t2_v7_b01",
@@ -1998,13 +2041,13 @@
               "boothCode": "T2-02",
               "sponsorName": "Chưa phân bổ NTT",
               "sponsorTier": "Gold",
-              "x": 5.1,
-              "y": 13.0,
+              "x": 10.3,
+              "y": 13.8,
               "z": 0.0,
               "w": 3.0,
               "d": 1.2,
               "h": 2.1,
-              "rot": 0,
+              "rot": 90,
               "color": "#d8a848",
               "layer": "second_booths",
               "verification": "PROPOSED_2027",
@@ -2020,7 +2063,7 @@
               "hasStandee": false,
               "hasBackdrop": true,
               "powerNeeded": true,
-              "meta": "Booth chuẩn 3.0×1.2m giữa Sảnh T2 (lùi đủ 1.4m khỏi chiếu tới cầu thang)"
+              "meta": "Booth chuẩn 3.0×1.2m áp tường hành lang Đông (quay mặt Tây, không chắn giữa sảnh)"
             },
             {
               "id": "t2_v7_b03",
@@ -2058,7 +2101,7 @@
               "type": "checkin",
               "label": "Quầy Check-in QR Chính (Tầng 2)",
               "x": 11.4,
-              "y": 11.4,
+              "y": 9.8,
               "z": 0.0,
               "w": 1.0,
               "d": 2.4,
@@ -2067,7 +2110,7 @@
               "color": "#2563eb",
               "layer": "checkin",
               "verification": "PROPOSED_2027",
-              "meta": "Quầy check-in dọc hành lang Đông (#395)"
+              "meta": "Quầy check-in dọc hành lang Đông cạnh Cột C2 (#395)"
             },
             {
               "id": "t2_v7_bd",
@@ -2086,6 +2129,11 @@
               "meta": "Backdrop check-in phía Bắc ô thang bộ (không cản cửa 204)"
             }
           ]
+        },
+        "option_empty_base": {
+          "name": "Sảnh trống – Kiến trúc nền HSU (0 booth · Tự xếp từ đầu)",
+          "description": "Xóa toàn bộ booth gợi ý Tầng 2, chỉ giữ kiến trúc nền HSU để BTC tự xếp từ đầu.",
+          "items": []
         },
         "option_b_migrated_v6": {
           "name": "Phương án B – Quy đổi từ V6 giữ nguyên tâm",
@@ -2718,6 +2766,11 @@
         "option_c_empty": {
           "name": "Layout Trống (Chỉ Sân khấu & 108 Khán đài)",
           "description": "Chỉ giữ hiện trạng kiến trúc cố định Aurora Hall 204",
+          "items": []
+        },
+        "option_empty_base": {
+          "name": "Hội trường trống – Kiến trúc nền HSU (0 vật thể sự kiện)",
+          "description": "Chỉ giữ kiến trúc nền cố định (sân khấu, màn LED, 108 ghế khán đài bậc thang), để BTC tự bố trí từ đầu.",
           "items": []
         }
       },
